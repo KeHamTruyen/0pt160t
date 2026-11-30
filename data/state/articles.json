@@ -9,15 +9,6 @@
       "updated_at": "2026-11-25T18:07:32Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns"
     },
-    "51343184586643": {
-      "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "a682a97838bc7ee8f64204a5fa546fcd9cc7acc48a8cbe2779ae6fd879942cd4",
-      "path": "data/docs/51343184586643-connect-cisco-webex-rooms-to-optisigns-digital-signage.md",
-      "slug": "51343184586643-connect-cisco-webex-rooms-to-optisigns-digital-signage",
-      "title": "Connect Cisco Webex Rooms to OptiSigns Digital Signage",
-      "updated_at": "2026-11-25T17:03:37Z",
-      "url": "https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage"
-    },
     "52069065128723": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
       "hash": "0ade95e0559649154f2a50aeb07cfc94a7a382565238441a98800ba9a3be04df",
@@ -278,8 +269,17 @@
       "title": "Billing: Purchase Orders, Invoices and Tax Exemption",
       "updated_at": "2026-11-25T17:16:41Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption"
+    },
+    "57946980891027": {
+      "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
+      "hash": "1c77acfe85abc019c010289c77a56f863bd873171c1c1d1a4e86b4192514c8bc",
+      "path": "data/docs/57946980891027-optisigns-meeting-viewer-for-zoom.md",
+      "slug": "57946980891027-optisigns-meeting-viewer-for-zoom",
+      "title": "OptiSigns Meeting Viewer for Zoom",
+      "updated_at": "2026-11-30T17:51:01Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom"
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "generated_at": "2026-11-29T15:58:57.487755+00:00"
+  "generated_at": "2026-11-30T19:55:05.374354+00:00"
 }

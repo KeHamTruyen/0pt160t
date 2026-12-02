@@ -9,15 +9,6 @@
       "updated_at": "2026-11-25T18:07:32Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns"
     },
-    "52069065128723": {
-      "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "0ade95e0559649154f2a50aeb07cfc94a7a382565238441a98800ba9a3be04df",
-      "path": "data/docs/52069065128723-connect-zoom-rooms-to-optisigns-digital-signage.md",
-      "slug": "52069065128723-connect-zoom-rooms-to-optisigns-digital-signage",
-      "title": "Connect Zoom Rooms to OptiSigns Digital Signage",
-      "updated_at": "2026-11-25T17:03:35Z",
-      "url": "https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage"
-    },
     "52113036672403": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
       "hash": "19b26a9033f92e0fefd614a0e53dd939fda7da6ded6b24795a77ba302f5037a9",
@@ -209,11 +200,11 @@
     },
     "56493703696659": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "9299abc8a1dfc3a52d7f1f85233795ec4388551cde111942a3eff5ce7c431b5d",
+      "hash": "fb3234fb5e02448e709d39b69c5e06ebc39ee683e2376daa72dc79c60d1a58e6",
       "path": "data/docs/56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
       "slug": "56493703696659-how-to-display-datadog-dashboards-on-optisigns",
       "title": "How to Display Datadog Dashboards on OptiSigns",
-      "updated_at": "2026-11-25T17:02:49Z",
+      "updated_at": "2026-12-01T04:08:56Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
     },
     "56498363329683": {
@@ -278,8 +269,17 @@
       "title": "OptiSigns Meeting Viewer for Zoom",
       "updated_at": "2026-11-30T17:51:01Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom"
+    },
+    "58092679349907": {
+      "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
+      "hash": "982a3870946ba3d026574cd3034941f831b9d7251032ee88da248ad3061c791a",
+      "path": "data/docs/58092679349907-how-to-use-the-25live-app.md",
+      "slug": "58092679349907-how-to-use-the-25live-app",
+      "title": "How to Use the 25Live App",
+      "updated_at": "2026-11-30T20:36:41Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "generated_at": "2026-11-30T19:55:05.374354+00:00"
+  "generated_at": "2026-12-02T03:54:26.181011+00:00"
 }

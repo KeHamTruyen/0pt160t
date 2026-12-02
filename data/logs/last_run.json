@@ -2,24 +2,37 @@
   "added": 1,
   "articles": [
     {
-      "chunks": 26,
+      "chunks": 16,
       "file_search": {
-        "display_name": "57946980891027-optisigns-meeting-viewer-for-zoom.md",
+        "display_name": "58092679349907-how-to-use-the-25live-app.md",
         "document": null,
         "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/57946980891027optisignsmeet-6mmy485v5q63"
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58092679349907howtousethe25-zeqi0swgyr0f"
       },
-      "id": 57946980891027,
+      "id": 58092679349907,
       "status": "added",
-      "title": "OptiSigns Meeting Viewer for Zoom",
-      "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom"
+      "title": "How to Use the 25Live App",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
+    },
+    {
+      "chunks": 18,
+      "file_search": {
+        "display_name": "56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
+        "document": null,
+        "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/56493703696659howtodisplayd-v64het0rbeqw"
+      },
+      "id": 56493703696659,
+      "status": "updated",
+      "title": "How to Display Datadog Dashboards on OptiSigns",
+      "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
     }
   ],
-  "chunks_indexed": 26,
+  "chunks_indexed": 34,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "files_uploaded": 1,
-  "finished_at": "2026-11-30T19:55:05.374860+00:00",
-  "skipped": 30,
-  "started_at": "2026-11-30T19:54:55.797677+00:00",
-  "updated": 0
+  "files_uploaded": 2,
+  "finished_at": "2026-12-02T03:54:26.181626+00:00",
+  "skipped": 29,
+  "started_at": "2026-12-02T03:54:07.519159+00:00",
+  "updated": 1
 }

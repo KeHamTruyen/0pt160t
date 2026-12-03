@@ -1,5 +1,5 @@
 {
-  "added": 1,
+  "added": 0,
   "articles": [
     {
       "chunks": 16,
@@ -7,32 +7,19 @@
         "display_name": "58092679349907-how-to-use-the-25live-app.md",
         "document": null,
         "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58092679349907howtousethe25-zeqi0swgyr0f"
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58092679349907howtousethe25-l935off4kmzr"
       },
       "id": 58092679349907,
-      "status": "added",
+      "status": "updated",
       "title": "How to Use the 25Live App",
       "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
-    },
-    {
-      "chunks": 18,
-      "file_search": {
-        "display_name": "56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
-        "document": null,
-        "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/56493703696659howtodisplayd-v64het0rbeqw"
-      },
-      "id": 56493703696659,
-      "status": "updated",
-      "title": "How to Display Datadog Dashboards on OptiSigns",
-      "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
     }
   ],
-  "chunks_indexed": 34,
+  "chunks_indexed": 16,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "files_uploaded": 2,
-  "finished_at": "2026-12-02T03:54:26.181626+00:00",
-  "skipped": 29,
-  "started_at": "2026-12-02T03:54:07.519159+00:00",
+  "files_uploaded": 1,
+  "finished_at": "2026-12-03T08:37:46.600366+00:00",
+  "skipped": 30,
+  "started_at": "2026-12-03T08:37:37.918948+00:00",
   "updated": 1
 }

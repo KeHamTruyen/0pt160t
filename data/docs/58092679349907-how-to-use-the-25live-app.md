@@ -2,7 +2,7 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
 
-Last Updated: 2026-12-02T22:54:40Z
+Last Updated: 2026-12-03T20:25:00Z
 
 ### In this article, we'll show how to display your 25Live events on your digital signs with OptiSigns.
 

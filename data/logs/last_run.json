@@ -1,25 +1,11 @@
 {
   "added": 0,
-  "articles": [
-    {
-      "chunks": 16,
-      "file_search": {
-        "display_name": "58092679349907-how-to-use-the-25live-app.md",
-        "document": null,
-        "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58092679349907howtousethe25-3wr352hoxo09"
-      },
-      "id": 58092679349907,
-      "status": "updated",
-      "title": "How to Use the 25Live App",
-      "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
-    }
-  ],
-  "chunks_indexed": 16,
+  "articles": [],
+  "chunks_indexed": 0,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "files_uploaded": 1,
-  "finished_at": "2026-12-04T15:38:21.932869+00:00",
-  "skipped": 30,
-  "started_at": "2026-12-04T15:38:11.158818+00:00",
-  "updated": 1
+  "files_uploaded": 0,
+  "finished_at": "2026-12-05T16:03:53.594659+00:00",
+  "skipped": 31,
+  "started_at": "2026-12-05T16:03:51.700573+00:00",
+  "updated": 0
 }

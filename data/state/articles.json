@@ -101,11 +101,11 @@
     },
     "54095075680275": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "eff4503039ee3fba9b9d11d207bfcb63e43f01fc99e5d5ff63ed36f2f9ac1f4d",
+      "hash": "d3403b3e54c287d3c6ed11692a61190b1be5862ed50f029a07832ba74aa56e35",
       "path": "data/docs/54095075680275-optidev-add-on-free-trial-and-pricing.md",
       "slug": "54095075680275-optidev-add-on-free-trial-and-pricing",
       "title": "OptiDev Add-on - Free Trial and Pricing",
-      "updated_at": "2026-11-25T18:11:48Z",
+      "updated_at": "2026-12-07T18:56:14Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing"
     },
     "55416185869331": {
@@ -281,5 +281,5 @@
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "generated_at": "2026-12-06T16:06:52.936370+00:00"
+  "generated_at": "2026-12-07T20:28:19.509902+00:00"
 }

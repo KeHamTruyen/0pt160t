@@ -9,15 +9,6 @@
       "updated_at": "2026-11-25T18:07:32Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns"
     },
-    "52113036672403": {
-      "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "19b26a9033f92e0fefd614a0e53dd939fda7da6ded6b24795a77ba302f5037a9",
-      "path": "data/docs/52113036672403-room-integrations-turn-your-meeting-rooms-into-digital-signage.md",
-      "slug": "52113036672403-room-integrations-turn-your-meeting-rooms-into-digital-signage",
-      "title": "Room Integrations: Turn Your Meeting Rooms into Digital Signage",
-      "updated_at": "2026-11-25T17:03:33Z",
-      "url": "https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage"
-    },
     "52350277262483": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
       "hash": "54b28b348ece444baa38c61c5b7aa9846389bf5c6d7de53f9c2d5a9dd9b9c9fd",
@@ -101,11 +92,11 @@
     },
     "54095075680275": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "d3403b3e54c287d3c6ed11692a61190b1be5862ed50f029a07832ba74aa56e35",
+      "hash": "bcb1ca8de284a5430ebf86535b02354fb709d6a143e203aca38f3e21120dbe4a",
       "path": "data/docs/54095075680275-optidev-add-on-free-trial-and-pricing.md",
       "slug": "54095075680275-optidev-add-on-free-trial-and-pricing",
       "title": "OptiDev Add-on - Free Trial and Pricing",
-      "updated_at": "2026-12-07T18:56:14Z",
+      "updated_at": "2026-12-07T21:27:07Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing"
     },
     "55416185869331": {
@@ -227,11 +218,11 @@
     },
     "56987330525587": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "a9d27930f3a7189d8172f0c55d00e3778241c6147179c7e07a12e9b01e5f6f71",
+      "hash": "92e12821e706bba9cae1a4ae87e79f696ffb3268ffd81050b8faefbeebc8521e",
       "path": "data/docs/56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
       "slug": "56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector",
       "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
-      "updated_at": "2026-11-25T17:02:43Z",
+      "updated_at": "2026-12-08T18:04:02Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector"
     },
     "57645638683411": {
@@ -278,8 +269,17 @@
       "title": "How to Use the 25Live App",
       "updated_at": "2026-12-03T20:25:00Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
+    },
+    "58353855836307": {
+      "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
+      "hash": "059798409ebf36bb5e9188c5037d9235918b22c0107a0b2f483aa4b174d18989",
+      "path": "data/docs/58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+      "slug": "58353855836307-how-to-use-trash-to-restore-deleted-content",
+      "title": "How to Use Trash to Restore Deleted Content",
+      "updated_at": "2026-12-07T23:06:29Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "generated_at": "2026-12-07T20:28:19.509902+00:00"
+  "generated_at": "2026-12-08T19:16:49.029474+00:00"
 }

@@ -218,11 +218,11 @@
     },
     "56987330525587": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "92e12821e706bba9cae1a4ae87e79f696ffb3268ffd81050b8faefbeebc8521e",
+      "hash": "47c7399e4c092af13bdcf1eb10fd52f54267e0f9ec1c424ee81947dafbb6e018",
       "path": "data/docs/56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
       "slug": "56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector",
       "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
-      "updated_at": "2026-12-08T18:04:02Z",
+      "updated_at": "2026-12-08T20:02:36Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector"
     },
     "57645638683411": {
@@ -263,11 +263,11 @@
     },
     "58092679349907": {
       "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-      "hash": "5cf6aaac85f518a488c2874f14672aec19438387ef4f2c2565025cb8ba02d808",
+      "hash": "d163cab05e3f91229e58e0d90a40055c0306f793c987a7262e3b3d88793c0e16",
       "path": "data/docs/58092679349907-how-to-use-the-25live-app.md",
       "slug": "58092679349907-how-to-use-the-25live-app",
       "title": "How to Use the 25Live App",
-      "updated_at": "2026-12-03T20:25:00Z",
+      "updated_at": "2026-12-09T18:21:27Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
     },
     "58353855836307": {
@@ -281,5 +281,5 @@
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "generated_at": "2026-12-08T19:16:49.029474+00:00"
+  "generated_at": "2026-12-09T21:59:25.810342+00:00"
 }

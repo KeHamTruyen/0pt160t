@@ -1,18 +1,18 @@
 {
-  "added": 1,
+  "added": 0,
   "articles": [
     {
-      "chunks": 12,
+      "chunks": 20,
       "file_search": {
-        "display_name": "58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+        "display_name": "58092679349907-how-to-use-the-25live-app.md",
         "document": null,
         "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58353855836307howtousetrash-4c29jttkrxln"
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58092679349907howtousethe25-qoens49lh5va"
       },
-      "id": 58353855836307,
-      "status": "added",
-      "title": "How to Use Trash to Restore Deleted Content",
-      "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+      "id": 58092679349907,
+      "status": "updated",
+      "title": "How to Use the 25Live App",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
     },
     {
       "chunks": 17,
@@ -20,32 +20,19 @@
         "display_name": "56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
         "document": null,
         "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/56987330525587connectchatgp-zk8gkag2r7og"
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/56987330525587connectchatgp-7k9t4zs92nxq"
       },
       "id": 56987330525587,
       "status": "updated",
       "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
       "url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector"
-    },
-    {
-      "chunks": 21,
-      "file_search": {
-        "display_name": "54095075680275-optidev-add-on-free-trial-and-pricing.md",
-        "document": null,
-        "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/54095075680275optidevaddonf-43aalktrt6g6"
-      },
-      "id": 54095075680275,
-      "status": "updated",
-      "title": "OptiDev Add-on - Free Trial and Pricing",
-      "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing"
     }
   ],
-  "chunks_indexed": 50,
+  "chunks_indexed": 37,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "files_uploaded": 3,
-  "finished_at": "2026-12-08T19:16:49.030188+00:00",
-  "skipped": 28,
-  "started_at": "2026-12-08T19:16:21.656945+00:00",
+  "files_uploaded": 2,
+  "finished_at": "2026-12-09T21:59:25.810971+00:00",
+  "skipped": 29,
+  "started_at": "2026-12-09T21:59:09.783859+00:00",
   "updated": 2
 }

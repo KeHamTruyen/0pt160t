@@ -2,7 +2,7 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector
 
-Last Updated: 2026-12-08T18:04:02Z
+Last Updated: 2026-12-08T20:02:36Z
 
 ### In this article, we'll connect your AI assistant to OptiSigns and show what you can ask it to do.
 
@@ -25,10 +25,10 @@ With the OptiSigns AI Connector, you can update your screens by asking the AI as
 
 - An OptiSigns account on any plan. The AI Connector is included at no extra cost and is on for every account, so there is nothing to turn on.
 - One of these AI assistants:
-- **ChatGPT**
-- **Claude**, on claude.ai, the Claude desktop app or the mobile app
-- **Grok**
-- The coding agents **Claude Code**, **Codex** or **OpenCode**
+	- **ChatGPT**
+	- **Claude**, on claude.ai, the Claude desktop app or the mobile app
+	- **Grok**
+	- The coding agents **Claude Code**, **Codex** or **OpenCode**
 - On ChatGPT Business and Enterprise, or Claude Team and Enterprise, an admin may need to add OptiSigns for you.
 - A web browser for the one\-time sign\-in.
 

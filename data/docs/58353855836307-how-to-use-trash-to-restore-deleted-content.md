@@ -2,7 +2,7 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content
 
-Last Updated: 2026-12-07T23:06:29Z
+Last Updated: 2026-12-11T18:06:45Z
 
 ### In this article, we'll show how to find, restore and permanently delete content in Trash.
 

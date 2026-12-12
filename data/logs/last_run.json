@@ -1,11 +1,38 @@
 {
   "added": 0,
-  "articles": [],
-  "chunks_indexed": 0,
+  "articles": [
+    {
+      "chunks": 12,
+      "file_search": {
+        "display_name": "58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+        "document": null,
+        "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/58353855836307howtousetrash-1be5sbwoyvj3"
+      },
+      "id": 58353855836307,
+      "status": "updated",
+      "title": "How to Use Trash to Restore Deleted Content",
+      "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+    },
+    {
+      "chunks": 17,
+      "file_search": {
+        "display_name": "56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
+        "document": null,
+        "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
+        "operation_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8/upload/operations/56987330525587connectchatgp-y4qu7gz3dxve"
+      },
+      "id": 56987330525587,
+      "status": "updated",
+      "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
+      "url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector"
+    }
+  ],
+  "chunks_indexed": 29,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-uu3mvcamf9c8",
-  "files_uploaded": 0,
-  "finished_at": "2026-12-10T23:43:38.786991+00:00",
-  "skipped": 31,
-  "started_at": "2026-12-10T23:43:36.872671+00:00",
-  "updated": 0
+  "files_uploaded": 2,
+  "finished_at": "2026-12-12T00:07:25.099824+00:00",
+  "skipped": 29,
+  "started_at": "2026-12-12T00:07:09.480222+00:00",
+  "updated": 2
 }

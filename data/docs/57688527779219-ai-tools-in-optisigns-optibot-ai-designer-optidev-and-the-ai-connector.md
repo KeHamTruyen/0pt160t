@@ -2,7 +2,7 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector
 
-Last Updated: 2026-11-25T17:12:40Z
+Last Updated: 2026-12-15T17:46:47Z
 
 ### In this article, we'll walk through every way you can use AI with OptiSigns, what happens to your data, and how to turn each AI tool off.
 

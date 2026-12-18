@@ -21,6 +21,8 @@ Broadcast takes a picture of a dashboard on a schedule you choose and delivers i
 
 Use it to send the weekly KPI dashboard to leadership every Monday morning, post the daily production board to a Teams channel before stand\-up, or keep a PDF record of what a screen showed each day. The people receiving it never need an OptiSigns login.
 
+
+
 ---
 
 ## What You'll Need
@@ -29,9 +31,13 @@ Use it to send the weekly KPI dashboard to leadership every Monday morning, post
 - An **account admin** role \- Owner, Admin or Super Admin.
 - At least one asset worth capturing. This is usually a BI dashboard such as Power BI, Tableau, Grafana or Looker Studio, but can be anything you wish.
 
+
+
 | **NOTE** |
 | --- |
 | If you have just upgraded your plan, Broadcast can take up to 15 minutes to appear. Signing out and back in applies it immediately. |
+
+
 
 ---
 
@@ -47,6 +53,8 @@ You will provide:
 
 Creating a broadcast does not run it. Use **Run now** when you want to see the result immediately. Every snapshot sent is filed under the **Snapshots** tab so you can see it again when you want.
 
+
+
 ---
 
 ## Where to Find Broadcast
@@ -55,6 +63,8 @@ Creating a broadcast does not run it. Use **Run now** when you want to see the r
 - **Files/Assets** \- an asset's three\-dot menu has **Add to Broadcast**, and **Show Broadcasts Using This** to see which broadcasts already include it.
 
 ![Broadcast page with the Broadcasts and Snapshots tabs and the New broadcast button](https://support.optisigns.com/hc/article_attachments/55416153771283)
+
+
 
 ---
 
@@ -71,6 +81,8 @@ Under **Send to**, select a destination icon. For more information on these, see
 ![Email destination expanded showing Recipients, Subject and the Needs setup badge](https://support.optisigns.com/hc/article_attachments/55416167605779)
 
 Next to **Selected assets**, select **Change** and choose one or more assets.
+
+
 
 | **NOTE** |
 | --- |
@@ -90,6 +102,8 @@ Then set the **Run window** \- the hour the snapshot is taken in, for example **
 
 Select **Create**. The broadcast is saved and scheduled, but does not run until its first scheduled time \- or until you use **Run now**.
 
+
+
 ---
 
 ## Destinations
@@ -102,6 +116,8 @@ The following are the destinations you can send a Broadcast to:
 - **PDF** \- For this, input nothing. A PDF will be filed under the Snapshots tab each run, and can be disseminated however you wish.
 
 Every delivered message carries a link back to that broadcast's settings in OptiSigns.
+
+
 
 ---
 
@@ -125,15 +141,21 @@ From a broadcast's **...** menu:
 
 A run can also succeed partially \- the history shows how many of the selected assets were captured.
 
+
+
 ---
 
 ## Snapshots
 
 The **Snapshots** tab is the archive of every snapshot taken for your account. Search it, or filter by date, broadcast, destination and status, then download or delete snapshots \- individually or in bulk. Runs you triggered yourself are tagged **Manual**.
 
+
+
 | **IMPORTANT** |
 | --- |
 | Snapshots are kept for **30 days**. Download links \- including the links inside delivered messages \- expire after **7 days**. Save anything you need to keep. |
+
+
 
 ---
 
@@ -163,11 +185,14 @@ Broadcast needs an account admin on the Pro Plus, Engage or Enterprise plan. If 
 
 Broadcast captures a single still image, so video, audio, live streams, split screens and kiosk content are excluded by design. Screens cannot be broadcast \- choose the asset the screen plays.
 
+
+
 ---
 
 ## For Developers: Webhook Payload
 
 Each run sends a POST request with a JSON body like this:
+
 
 ```
 {
@@ -185,6 +210,8 @@ Each run sends a POST request with a JSON body like this:
 - reportId (the same value as broadcastId) and artifactUrl / artifactContentType (the first artifact) are also sent, for older integrations.
 - For a run you started with Run now, scheduledFor is sent as manual: followed by a timestamp rather than an ISO date.
 - Respond with a 2xx status. Any other response is recorded as a failed delivery in the run history, where it can be retried.
+
+
 
 ---
 

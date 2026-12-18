@@ -16,6 +16,8 @@ With the Weather Radar app, your screens show a live precipitation radar map for
 
 The map updates on its own. Once it is on a screen, there is nothing to refresh.
 
+
+
 ---
 
 ## What You'll Need
@@ -25,9 +27,13 @@ The map updates on its own. Once it is on a screen, there is nothing to refresh.
 - An OptiSigns\-enabled device
 - A screen, set up and paired with OptiSigns
 
+
+
 | **IMPORTANT** |
 | --- |
 | Weather Radar currently covers the United States only. The **Location** search offers US places, and there is no radar coverage outside the US. Results are best inside the continental US, where map detail and lightning are available. **NOTE:** Looking for the app that showed a windy.com map? That app is now called **Windy**, and it is covered in [How to Use Weather Apps in OptiSigns](https://support.optisigns.com/hc/en-us/articles/360017964153). |
+
+
 
 ---
 
@@ -36,6 +42,8 @@ The map updates on its own. Once it is on a screen, there is nothing to refresh.
 The radar comes from the US National Weather Service's precipitation radar. A new radar picture is published every 10 minutes, usually about 3 minutes after it is observed. Your screen checks for new pictures every few minutes and adds them as they arrive.
 
 When the forecast is switched on, the map plays the recent radar and then carries on into the next hour, so viewers can see where the weather is moving.
+
+
 
 ---
 
@@ -63,6 +71,8 @@ The orientation menu at the top right of the form switches the preview between *
 
 Click **Save**, then assign the asset to a screen, playlist or schedule.
 
+
+
 ---
 
 ## Reading the Map
@@ -74,6 +84,8 @@ Click **Save**, then assign the asset to a screen, playlist or schedule.
 - **Lightning** \- Inside the continental US, recent lightning strikes are marked on the map.
 - **City names** \- Nearby towns and cities are labelled. When labels would overlap, the smaller places are hidden.
 - **Credits** \- A small line along the bottom credits the radar and map data sources. It is required by the data providers and cannot be removed.
+
+
 
 ---
 
@@ -110,6 +122,8 @@ Weather Radar covers the US only for now. For weather outside the US, use the [W
 **The animation is not smooth on an older device.** 
 
 The app uses the device's graphics hardware to animate smoothly. Older devices fall back to a simpler animation, which can look less fluid.
+
+
 
 ---
 

@@ -18,6 +18,8 @@ The OptiDev add\-on lets you build custom, AI\-powered apps and put them straigh
 
 This article covers what it costs, what's included each month, how the 14\-day free trial works, and what happens when you change or cancel the add\-on.
 
+
+
 ---
 
 ## What You'll Need
@@ -32,6 +34,8 @@ To get started with an OptiDev add\-on, you'll need:
 Once the add\-on is active, OptiDev is available from the **OptiDev** tab in your account. There's nothing to install and nothing to configure.
 
 ![OptiDev tab with the Your screens. Anything you can describe. prompt box](https://support.optisigns.com/hc/article_attachments/58344193560211)
+
+
 
 ---
 
@@ -51,6 +55,8 @@ Two things make OptiDev different from adding a normal asset:
 - **Apps go straight to your screens** \- Build one in the **OptiDev** tab and push it to your screens right away.
 - **Apps stay current** \- Change the project and every screen showing it picks up the change automatically. Nothing to re\-upload, nothing to re\-assign.
 
+
+
 ---
 
 ## How Add\-on Licenses Work
@@ -61,11 +67,15 @@ An add\-on license does two things: it entitles a screen to show an OptiDev app,
 
 Your add\-on licenses are counted separately from your OptiSigns screens, so you can have 3 OptiDev add\-on licenses while running 20 screens on OptiSigns.
 
+
+
 ---
 
 ## OptiDev Add\-on Pricing
 
 OptiDev comes as a base package that includes 3 add\-on licenses. To cover more screens, add licenses one at a time.
+
+
 
 | Currency | Base package (3 add\-on licenses) | Each additional add\-on license |
 | --- | --- | --- |
@@ -80,6 +90,8 @@ Paying annually saves around 10% compared with monthly.
 OptiDev is billed as an add\-on on your OptiSigns subscription, so it appears on the same invoice and renews on the same date as your plan. Adding it part\-way through a billing period charges a prorated amount straight away for the rest of that period, then the full amount from your next renewal.
 
 You're billed in your account's currency, and tax is added on top where it applies. You'll always see the exact total in your own currency before you confirm.
+
+
 
 ---
 
@@ -112,6 +124,8 @@ Your AI credits and cloud balance reset every month. They don't roll over, so un
 
 If you need more of either before the reset, you can top up inside OptiDev at any time. No plan change is needed.
 
+
+
 | **NOTE** |
 | --- |
 | Credits you buy as a top\-up work differently from your monthly allowance. They stay on your account until you use them and are not cleared by the monthly reset. |
@@ -122,6 +136,8 @@ Your screens keep playing. Anything already published stays on screen and keeps 
 
 - **Out of AI credits** \- You can't build or refine apps until your allowance resets or you top up.
 - **Out of cloud balance** \- You can't publish a new app or activate OptiDev Cloud on a project until you add funds.
+
+
 
 ---
 
@@ -152,6 +168,8 @@ Your trial converts to a paid add\-on automatically. At the end of the 14 days w
 - **To keep OptiDev** \- Do nothing. Billing starts automatically when the trial ends.
 - **To avoid being charged** \- Cancel before the 14 days are up. There's no charge if you cancel during the trial, and the trial ends right away.
 
+
+
 | **NOTE** |
 | --- |
 | We recommend noting the trial's end date. If you don't cancel the trial, that's the date of payment. |
@@ -161,6 +179,8 @@ You can also end the trial early by buying the add\-on from the **Subscription P
 If you're still on your OptiSigns free trial when your OptiDev 14 days are up, there's no subscription to bill yet, so OptiDev switches off instead of converting. To keep it, start your paid OptiSigns plan before your OptiDev trial ends. OptiDev also switches off at the end of its trial, instead of converting, if a decrease is scheduled on your subscription at that time.
 
 If payment fails, the add\-on is switched off rather than left running, and OptiDev access is removed. Update your payment method in **Payment Settings**, then buy the add\-on again to restore it. Your data will remain unchanged.
+
+
 
 ---
 
@@ -177,6 +197,8 @@ Change your add\-on license count with **Update Licenses** on the **OptiDev** ca
 You can't reduce your license count below 3, or below the number of screens currently using OptiDev. Remove OptiDev from individual screens first, then lower the count. To go below 3, cancel OptiDev.
 
 If you have another billing change scheduled, adding licenses asks you to cancel it first: click **Cancel it and continue**, or **Keep scheduled change**. See [Billing: Changing Plans or Screen Counts](https://support.optisigns.com/hc/en-us/articles/1500000493782).
+
+
 
 ---
 
@@ -196,11 +218,15 @@ Until that date OptiDev keeps working and your published apps stay on your scree
 
 While the cancellation is scheduled, the OptiDev card shows when it ends. To keep OptiDev, click **Cancel change** on the **Subscription Plan** card.
 
+
+
 ---
 
 ## Contact Support
 
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the OptiDev add\-on.
+
+
 
 ---
 

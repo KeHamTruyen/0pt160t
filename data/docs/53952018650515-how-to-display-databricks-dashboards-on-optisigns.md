@@ -24,6 +24,8 @@ With the Databricks app, you can display a live **Databricks AI/BI dashboard** o
 
 Once set up, the dashboard renders automatically. It does not require a login on the screen, and it refreshes on a schedule you choose.
 
+
+
 ---
 
 ## What You'll Need
@@ -42,6 +44,8 @@ Within Databricks, you'll also need these four values: 
 - **Service Principal OAuth Secret**
 
 We will show how to find them in the article below.
+
+
 
 ---
 
@@ -62,6 +66,8 @@ Open **Identity and access**, then find **Service principals** and hit **Manage*
 ![Add service principal dialog with Add new service principal to account and workspace selected](https://support.optisigns.com/hc/article_attachments/54089526939667)Keep the default entitlements (**Consumer**, **Databricks SQL**, **Workspace** \= On; **Admin** \= Off) → **Add service principal:**
 
 ![Add service principal dialog with the name and entitlements set and Admin access off](https://support.optisigns.com/hc/article_attachments/54089526941331)Next, open the service principal. Your **Client ID** and **Secret** will show. Copy these values. You'll need them.
+
+
 
 | **NOTE** |
 | --- |
@@ -99,9 +105,13 @@ These values correspond [to the In DataBricks section](#InDatabricks) of this ar
 
 Click **Add** to save the connection.
 
+
+
 | **NOTE** |
 | --- |
 | One connection is equal to one Databricks workspace.If you have more than one workspace, add a separate connection for each. |
+
+
 
 ---
 
@@ -148,6 +158,8 @@ Back in OptiSigns, **reopen the app config** (or re\-select the connection) so t
 
 **Only needed if you published with** ***Individual data permission***. With *Share data permission*, queries run on the publisher's credentials and you can skip this step.
 
+
+
 | **NOTE** |
 | --- |
 | Sharing the dashboard is not the same as granting access to its data. Sharing lets the service principal OPEN the dashboard. Reading the tables behind it needs separate Unity Catalog privileges. Without them, the dashboard loads with all its titles and layout, but every tile will show "Unable to render visualization." |
@@ -177,6 +189,8 @@ Choose based on what you're comfortable with the screens being able to query:
 - **Schema level** — the service principal reads only the schemas your dashboards use.
 - **Catalog level** — one grant, but the service principal can read everything in the catalog.
 
+
+
 ---
 
 ## Create a Databricks App Within OptiSigns
@@ -194,6 +208,8 @@ To do this, open OptiSigns and go to **Files/Assets** → **Apps** → **Databri
 - **Dashboard \-** Choose from a list of dashboards associated with this connection.
 - **Display**
 	- **Refresh (seconds) \-** How often you want to refresh the Dashboard. This can be as low as 30s or as high as 3600s. Note that this will cause OptiSigns to fetch updated data, meaning it will flash on your display. More frequent updates will cause more load on the Databricks warehouse.
+
+
 
 ---
 
@@ -222,6 +238,8 @@ You can also deploy it as part of a split screen, allowing you to show other ass
 When you republish your dashboard within Databricks, your changes will appear within one refresh interval.
 
 Your dashboard shows Databricks' cached query results. For the newest data, we recommend you set up a scheduled refresh of the dashboard within Databricks. Your screen will then display the latest results on its next refresh.
+
+
 
 ---
 
@@ -259,6 +277,8 @@ You can always refresh your screen manually to get the latest update.
 #### My Databricks dashboard used to display fine, but stopped all of a sudden! What's wrong?
 
 Usually, this has to do with an expired or rotated service principal secret. Try generating a new secret within Databricks and updating your OptiSigns connection.
+
+
 
 ---
 

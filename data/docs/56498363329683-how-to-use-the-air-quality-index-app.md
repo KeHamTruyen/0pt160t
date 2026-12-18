@@ -18,6 +18,8 @@ With the Air Quality Index app, it's possible to display the current air quality
 
 Let's get started.
 
+
+
 ---
 
 ## What You'll Need
@@ -25,6 +27,8 @@ Let's get started.
 - An OptiSigns account \- [**Standard Plan** or higher](https://www.optisigns.com/pricing)
 - An [OptiSigns\-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
 - A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+
+
 
 ---
 
@@ -58,9 +62,13 @@ If you show the same app on screens in different places, turn on **Use device se
 
 ![Use device setting's location switch turned on, with the Location field below it](https://support.optisigns.com/hc/article_attachments/56498374945043)
 
+
+
 | **NOTE** |
 | --- |
 | **Location** is still required with this setting on. It becomes the fallback, used by any screen that doesn't have a location set. |
+
+
 
 ---
 
@@ -93,6 +101,8 @@ Now hit **Save**. You'll have created an Air Quality Index app, and it will appe
 
 ![New Air Quality Index asset shown in Files/Assets](https://support.optisigns.com/hc/article_attachments/56498353442579)
 
+
+
 ---
 
 ## Deploying an Air Quality Index App
@@ -112,6 +122,8 @@ The **Select Asset** window will open. Search for your Air Quality Index app, cl
 Back in **Edit Screen**, hit **Save**. Your air quality readings will now display on your screen.
 
 Your Air Quality Index app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+
+
 
 ---
 

@@ -14,6 +14,8 @@ Last Updated: 2026-11-30T17:51:01Z
 
 Put a live Zoom meeting on any screen: a town hall in the lobby, an all\-hands in the break room, a training session in an overflow room. The screen joins the meeting on its own as a named guest and shows the speakers and shared content full screen.
 
+
+
 ---
 
 ## What You'll Need
@@ -30,6 +32,8 @@ Joining a live meeting needs a player with a modern browser engine:
 - **Recent Android players** — supported.
 - **Older streaming sticks** — cannot join a live meeting. The screen shows *"This screen can't join live meetings — use Livestream mode"*. On these screens, use the **Livestream** option described below.
 
+
+
 ---
 
 ## How It Works
@@ -44,11 +48,15 @@ What the screen does in a meeting:
 - **Joins as a guest.** It does not sign in to a Zoom account, and you do not connect your Zoom account to OptiSigns. The meeting host stays in control: the waiting room, passcode and removal all work as they do for any other guest.
 - **Shows up by name.** The host and other participants see the screen in the participant list under the name you choose.
 
+
+
 | **IMPORTANT** |
 | --- |
 | This version joins Zoom **meetings** only. Zoom **webinars** and meetings that require registration are not supported. Use a regular meeting invite link. |
 
 OptiSigns does not record meetings, and it does not store the audio or video of a meeting.
+
+
 
 ---
 
@@ -110,6 +118,8 @@ Under **Advanced**:
 
 Click **Save**. The asset appears in your Assets list. Assign it to a screen, add it to a playlist, or schedule it, like any other asset.
 
+
+
 | **NOTE** |
 | --- |
 | The preview in **Push To Screens** does not join the meeting. It shows a card that says *"Preview only. Push to a screen to join or view the meeting."* The meeting only appears on a real screen. |
@@ -117,6 +127,8 @@ Click **Save**. The asset appears in your Assets list. Assign it to a screen, ad
 If the screen doesn't join the meeting, see [Troubleshooting and FAQ](#Troubleshooting).
 
 ![The Push To Screens preview showing the Zoom meeting placeholder card](https://support.optisigns.com/hc/article_attachments/57947924996755)
+
+
 
 ---
 
@@ -158,6 +170,8 @@ If a screen can't join a live meeting (for example an older streaming stick), or
 
 For an HLS link, until the stream starts the screen shows your fallback image and *"The livestream hasn't started"*, and checks again every 30 seconds. For a YouTube link, YouTube's own waiting screen shows until the stream goes live.
 
+
+
 ---
 
 ## Removing the App
@@ -165,6 +179,8 @@ For an HLS link, until the stream starts the screen shows your fallback image an
 To remove the app, delete the Zoom Meeting asset in OptiSigns: in **Files/Assets**, select the asset and delete it. Any screen playing it leaves the meeting.
 
 There is nothing to uninstall in Zoom: the app does not connect to your Zoom account, so there is no Zoom Marketplace authorization to remove.
+
+
 
 ---
 
@@ -178,6 +194,8 @@ When you delete the asset, OptiSigns deletes the meeting settings stored for it:
 - the livestream link, fallback image choice, and display settings.
 
 OptiSigns never stores meeting audio, video, chat or recordings, so there is none to delete. Operational logs (for example, when a screen joined or failed to join) may be retained for security and service\-integrity purposes, as described in the [OptiSigns Privacy Policy](https://www.optisigns.com/privacy-policy). For account\-level deletion or data access requests, contact [support@optisigns.com](mailto:support@optisigns.com).
+
+
 
 ---
 
@@ -219,11 +237,15 @@ Here are a few of the more common issues our customers may face when using OptiS
 
 **Can I show the same meeting on several screens?** Yes. Assign the same asset to each screen. Each screen joins as its own guest.
 
+
+
 ---
 
 ## Contact Support
 
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the app, or to report a security issue.
+
+
 
 ---
 

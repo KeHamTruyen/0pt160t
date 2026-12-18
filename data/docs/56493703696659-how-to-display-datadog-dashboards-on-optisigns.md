@@ -22,6 +22,8 @@ With the Datadog app, you can display a live Datadog dashboard on any OptiSigns 
 
 OptiSigns shows your dashboard through Datadog's own secure embed, so it keeps itself up to date with no refresh to set. Nobody has to log in on the screen, and your Datadog keys never reach the device.
 
+
+
 ---
 
 ## What You'll Need
@@ -41,9 +43,13 @@ Within Datadog, you will collect three values:
 
 We will show how to find them in the article below.
 
+
+
 | **NOTE** |
 | --- |
 | The **Integrations** page is only available to team admins. If you are not a team admin, ask one to add the Datadog connection for you. Once the connection exists, you can still build the app and use it on your screens. |
+
+
 
 ---
 
@@ -58,6 +64,8 @@ Datadog runs several regional sites, and OptiSigns needs to know which one your 
 You can also click your avatar in Datadog. The site is shown under **Current Organization,** as in the picture below. This menu is also where you open **Organization Settings** for the next steps.
 
 ![Datadog account menu showing the organization's site as US1 - East](https://support.optisigns.com/hc/article_attachments/56493695889427)
+
+
 
 | **IMPORTANT** |
 | --- |
@@ -94,6 +102,8 @@ Click **Copy** and keep the key somewhere safe. We'll paste it into OptiSigns la
 
 ![New API Key dialog with the key value hidden and the Copy button highlighted](https://support.optisigns.com/hc/article_attachments/56493705344275)
 
+
+
 | **NOTE** |
 | --- |
 | By default, only Datadog admins can create API keys. If you are not an admin, you can copy an existing API key from the same page instead. |
@@ -113,9 +123,13 @@ Click **Copy** right away. Datadog only shows an application key once, so if you
 
 ![New application key dialog with the key hidden, its scopes listed and the Copy button highlighted](https://support.optisigns.com/hc/article_attachments/56493705803795)
 
+
+
 | **IMPORTANT** |
 | --- |
 | An application key belongs to the Datadog user who created it. If that user is deactivated, Datadog revokes the key and your screens stop showing the dashboard. A key owned by a shared service account avoids this. |
+
+
 
 ---
 
@@ -139,6 +153,8 @@ Fill in the form:
 ![Datadog site list showing US1, US3, US5, EU1, AP1, AP2, UK1 and the government sites](https://support.optisigns.com/hc/article_attachments/56493743701523)
 
 Click **Add**. OptiSigns checks the keys with Datadog as it saves, and tells you if Datadog rejects them. The new connection then appears in the list. Both keys are stored encrypted and are never shown again.
+
+
 
 ---
 
@@ -175,6 +191,8 @@ Fill in the form. There are three sections: **Connect**, **Dashboard**, and **Di
 
 Click **Save**. The app stays open after saving and shows a preview of your dashboard, so you can check it before it goes on a screen. Then assign the asset to a screen, or add it to a Playlist or Schedule.
 
+
+
 ---
 
 ## How OptiSigns Displays Your Dashboard
@@ -187,6 +205,8 @@ A few limits to know about:
 
 - Every screen showing the same app shows the same dashboard. Template variables are not supported.
 - Datadog allows up to 1,000 secure embeds per dashboard.
+
+
 
 ---
 
@@ -223,6 +243,8 @@ Delete the asset and create it again.
 #### Will my dashboard data be stored anywhere?
 
 No. OptiSigns does not copy your dashboard data. Datadog draws the dashboard directly on your screen through the secure embed. Your keys are stored encrypted on OptiSigns' servers and never reach the device.
+
+
 
 ---
 

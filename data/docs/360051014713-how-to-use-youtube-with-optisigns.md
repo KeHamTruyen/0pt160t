@@ -18,6 +18,8 @@ With the YouTube app, you can play any public YouTube video or Short on your dig
 
 Let's get started.
 
+
+
 ---
 
 ## What You'll Need
@@ -26,6 +28,8 @@ Let's get started.
 - A link to a public or unlisted YouTube video or Short
 - An [OptiSigns\-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
 - A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+
+
 
 ---
 
@@ -41,9 +45,13 @@ OptiSigns has five YouTube apps. Pick the one that matches what you want to show
 - **YouTube Live Schedule** \- Switches your screens to a channel's live stream at the times you schedule. You paste the channel's link or sign in with Google. See [How to Use YouTube Live Schedule with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360060284174).
 - **YouTube Dashboard** \- Shows your channel's YouTube Analytics as a dashboard. You sign in with Google. Requires the Standard plan or higher. See [How to Use the YouTube Dashboard App](https://support.optisigns.com/hc/en-us/articles/48626115821459).
 
+
+
 | **TIP** |
 | --- |
 | To show a stream that is live right now, paste its link into the YouTube app like any other video. To have your screens tune in whenever a channel goes live, use YouTube Live Schedule. |
+
+
 
 ---
 
@@ -66,6 +74,8 @@ The YouTube app settings will open. Fill in the following:
 	- A YouTube Shorts link
 
 Links with extra parts work as pasted.
+
+
 
 | **NOTE** |
 | --- |
@@ -103,6 +113,8 @@ Type a time in seconds or in minutes and seconds, such as `90`, `1:30` or `1m30s
 
 On its own, the video loops back to Start At each time it reaches End At. In a Playlist, it plays only the part you chose, and the Playlist counts just that part toward its length.
 
+
+
 | **NOTE** |
 | --- |
 | Playback Options does not appear for a live stream, as a live stream has no fixed length. |
@@ -110,6 +122,8 @@ On its own, the video loops back to Start At each time it reaches End At. In a P
 Now hit **Save**. You'll have created a YouTube app, and it will appear in your **Files/Assets**.
 
 ![The saved YouTube video, Mondo Cool Video, shown as a card in Files/Assets](https://support.optisigns.com/hc/article_attachments/56995007328403)
+
+
 
 ---
 
@@ -130,6 +144,8 @@ The **Select Asset** window will open. Search for your YouTube app, click it, th
 Back in **Edit Screen**, hit **Save**. Your YouTube video will now play on your screen.
 
 Your YouTube app can also be displayed in a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843) or [Schedule](https://support.optisigns.com/hc/en-us/articles/360016981853), or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+
+
 
 ---
 

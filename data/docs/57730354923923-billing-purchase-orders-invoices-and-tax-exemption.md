@@ -15,6 +15,8 @@ Last Updated: 2026-11-25T17:16:41Z
 
 Most customers pay by card or bank account right in the OptiSigns portal. If your organization needs a quote, a purchase order, an invoice or a check, or it's exempt from sales tax, our billing team sets that up for you. This article explains what to send and what happens next.
 
+
+
 ---
 
 ## Get a Quote and Pay by Purchase Order
@@ -30,11 +32,15 @@ Our billing team will send you a quote. Once your procurement department has iss
 
 We'll then email you an invoice with your PO number on it. The invoice email has a link to pay online, and it shows the date the payment is due.
 
+
+
 | **TIP** |
 | --- |
 | You can find copies of your invoices and receipts under **Billing History** in your account settings. See [View Billing History and Download Receipts](https://support.optisigns.com/hc/en-us/articles/360041587014#ViewBillingHistoryAndDownloadReceipts). |
 
 ![Invoice paid page with the amount, payment date and the Download invoice and Download receipt buttons](https://support.optisigns.com/hc/article_attachments/57730794066451)
+
+
 
 ---
 
@@ -45,11 +51,15 @@ We'll then email you an invoice with your PO number on it. The invoice email has
 
 ![Update Payment Method form in Payment Settings showing the Card and US bank account options](https://support.optisigns.com/hc/article_attachments/57730816478227) 
 
+
+
 ---
 
 ## W\-9 and Vendor Information
 
 If your accounts payable team needs our details to set OptiSigns up as a vendor, contact us at [billing@optisigns.com](mailto:billing@optisigns.com). We will be able to provide you with our current W\-9 form and all relevant Vendor Payment Information. If your organization uses a supplier portal or its own vendor form, please send that along with your request and our billing team will complete it.
+
+
 
 ---
 
@@ -65,6 +75,8 @@ If your billing address is outside the US, you can add your VAT number or other 
 
 ![Tax ID section in Payment Settings with the Update Tax button highlighted](https://support.optisigns.com/hc/article_attachments/57730820312211)
 
+
+
 ---
 
 ## Tax Exemption
@@ -76,9 +88,13 @@ Once our billing team has approved it, your future invoices won't include sales 
 - **Tax you've already paid** \- Sales tax charged before your exemption was approved is returned to you as account credit, which is used toward your next invoices.
 - **What's covered** \- The exemption applies to your subscription and to devices you order in the OptiSigns portal. It doesn't apply to devices bought from shop.optisigns.com or Amazon.
 
+
+
 | **NOTE** |
 | --- |
 | Tax exemption is separate from our discount for non\-profit and education organizations. To ask about the discount, see [Does OptiSigns offer Non\-profit/Education discount?](https://support.optisigns.com/hc/en-us/articles/360016252654) |
+
+
 
 ---
 
@@ -105,6 +121,8 @@ The **Tax ID** section only appears once you've saved a billing address outside 
 #### Can I Pay by Bank Account in Canadian Dollars or Another Currency?
 
 Paying from a bank account in the portal is available in US dollars only. Accounts billed in euros have other options, such as SEPA Direct Debit and iDEAL. For anything else, contact [billing@optisigns.com](mailto:billing@optisigns.com).
+
+
 
 ---
 

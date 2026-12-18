@@ -20,6 +20,8 @@ Managing large numbers of devices can seem overwhelming. That's why we've introd
 
 This tab and interface is largely designed for IT personnel and becomes available to OptiSigns Pro Plus plan subscribers once they've set up and registered 5 screens or more on OptiSigns. Only Owners and Super Admins can access the Devices tab.
 
+
+
 ---
 
 ## What You'll Need
@@ -27,6 +29,8 @@ This tab and interface is largely designed for IT personnel and becomes availabl
 - An OptiSigns [**Pro Plus plan or higher**](https://www.optisigns.com/pricing)
 - 5 or more screen licenses, set up and paired with OptiSigns
 - An Owner or Super Admin login account
+
+
 
 ---
 
@@ -42,9 +46,13 @@ This article will be going over each of the tabs on the left of the screen in de
 
 Clicking on any device on the list will open up a more in\-depth field on the right of the screen.
 
+
+
 | **IMPORTANT NOTE** |
 | --- |
 | Significantly more information is available for OptiSigns Devices (the OptiStick, Pro Player, or ProMax Player) as opposed to others. Please see the image below for an example of this. |
+
+
 
 | **OptiSigns Devices** | **Other Devices** |
 | --- | --- |
@@ -74,11 +82,13 @@ Next to these is the **More** option, which will expand to encompass numerous ad
 - **Storage Details \-** Clicking this button will display the Storage Details of your device on screen.
 - **Install OptiSigns Versions \-** Opens a window allowing you to choose which version of OptiSigns to install on your device, including old and beta versions.
 
+
 ![Install OptiSigns Versions dialog listing available app versions](https://support.optisigns.com/hc/article_attachments/53510275338387)
 - **OTA Update (Pro/ProMax Player only) \-** Begins an OTA update for your Pro or ProMax player, which will update the player's general firmware. This is separate from your OptiSigns version.
 - **Update Time Zone \-** Allows you to update the time zone of the OS on the device.
 - **Add/Remove WiFi \-** Lets you add or remove a WiFi connection from the device. Requires an initial WiFi setup for this to work.
 - **View Device Info \-** Lets you check device info:
+
 
 ![View Device Info dialog showing network, memory and storage details](https://support.optisigns.com/hc/article_attachments/53510275339283)
 - **Remote Command History \-** Displays the Remote Command history. This information can also be found on the **Activity** tab.
@@ -118,6 +128,8 @@ Any relevant Enterprise WiFi information will be put here.
 
 #### Content
 
+
+
 | **NOTE** |
 | --- |
 | Only available on OptiSigns devices. |
@@ -149,6 +161,8 @@ Here, you can see every change made to any individual device from within OptiSig
 
 #### Troubleshooting
 
+
+
 | **NOTE** |
 | --- |
 | Only available on OptiSigns devices. |
@@ -160,6 +174,8 @@ The **Troubleshooting** tab will allow an AI agent to SSH into your device and t
 This allows for greater, more in\-depth Troubleshooting than would be capable by simply issuing commands. This can only be done by Super Admins or the account Owner.
 
 Records of any troubleshooting sessions will be recorded here.
+
+
 
 ---
 
@@ -181,6 +197,8 @@ Your new fleet will appear below. Once you click into it, you can add devices to
 
 ![Devices page with the Add device button highlighted](https://support.optisigns.com/hc/article_attachments/53532869746323)You can also export a report on any Fleet devices by hitting the **Export** button, which will automatically download the Fleets report as a .csv file. To export devices, use the **Export** button on the main Devices page.
 
+
+
 ---
 
 ## Room Integrations
@@ -193,6 +211,8 @@ Please see our individual articles for more information:
 - [**Connect Cisco Webex Rooms to OptiSigns**](https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage)
 - [**Connect Microsoft Teams Rooms to OptiSigns**](https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage)
 - [**Connect Google Meet Hardware to OptiSigns**](https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage)
+
+
 
 ---
 
@@ -240,6 +260,8 @@ To do this, click **Add Network**.
 ![Add Network dialog for entering Wi-Fi details](https://support.optisigns.com/hc/article_attachments/53507223301651)
 
 Here, put in your Wi\-Fi information. These networks can then be pre\-assigned to new devices you add, or plan to add, and assigned as tags to Fleets.
+
+
 
 ---
 

@@ -12,6 +12,8 @@ If you're in Japan, it can be helpful to be informed of recent earthquakes. Our 
 
 Here's how to set it up.
 
+
+
 ---
 
 ## What You'll Need
@@ -20,11 +22,15 @@ Here's how to set it up.
 - An [OptiSigns\-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported)
 - A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
 
+
+
 ---
 
 ## Create a Japan Earthquake App
 
 To set up a Japan Earthquake app, go to the **Files/Assets** tab, then click **Apps** on the left side of the screen:
+
+
 
 | **English / 英語** | **Japanese / 日本語** |
 | --- | --- |
@@ -49,6 +55,8 @@ Find and click on **地震情報 / Japan Earthquake**.
 	- **Show Preparedness Tips** \- Toggle to allow preparedness tips to display.
 	- **Refresh Interval** \- How often the Earthquake app will refresh measured in seconds. When used in a playlist, it will refresh each time it is loaded.
 
+
+
 ---
 
 ## Deploying a Japan Earthquake App
@@ -57,6 +65,8 @@ You can deploy your new Japan Earthquake app as an individual asset, or as part 
 
 To get your new asset to a screen, go to the **Screens** tab, then click the screen you want to assign it to.
 
+
+
 | **English / 英語** |
 | --- |
 |  |
@@ -64,6 +74,8 @@ To get your new asset to a screen, go to the **Screens** tab, then click the scr
 |  |
 
 This brings us to the **Edit Screen** tab:
+
+
 
 | **English / 英語** | **Japanese / 日本語** |
 | --- | --- |
@@ -78,6 +90,8 @@ Then, select your created Japan Earthquake Asset:
 ![](https://support.optisigns.com/hc/article_attachments/53095698141203)Now hit **Save**. Your Japan Earthquake asset will now display on screen. 
 
 You can also deploy it as part of a split screen, allowing you to show other assets at the same time. See how in our [Split Screen app article.](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App) It can also be displayed in a Playlist or Schedule.
+
+
 
 ---
 

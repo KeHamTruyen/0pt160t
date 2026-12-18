@@ -19,6 +19,8 @@ If your venue is in Tokyo, a departure board in the lobby answers the question e
 
 Here's how to set it up.
 
+
+
 ---
 
 ## What You'll Need
@@ -27,6 +29,8 @@ Here's how to set it up.
 - An [OptiSigns\-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported)
 - A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
 - A venue near a **Toei** station or bus stop \- see the coverage note below
+
+
 
 ---
 
@@ -37,9 +41,13 @@ The app covers the **Toei** network operated by the Tokyo Metropolitan Bureau of
 - **Subway Services**: Asakusa Line, Mita Line, Shinjuku Line, Oedo Line
 - **Bus Services:** All Toei\-operated routes and stops
 
+
+
 | **IMPORTANT** |
 | --- |
 | Tokyo Metro, JR East, and private railways are **not** included. If your nearest station is served by both Toei and another operator, the board shows only the Toei lines at that station. Choosing a station with no Toei service leaves the board empty. We intend to add additional operators as time goes on. |
+
+
 
 ---
 
@@ -47,17 +55,23 @@ The app covers the **Toei** network operated by the Tokyo Metropolitan Bureau of
 
 Each Japan Transit asset shows a single station or bus stop, and lists every Toei line or route that serves it. Departure times come from the published Toei timetable, refreshed daily, with live running information layered on top so a train that is late shows as delayed rather than on time. When a station has more departures than fit on one page, the board pages through them at the speed you choose.
 
+
+
 ---
 
 ## Create a Japan Transit App
 
 To set up a Japan Transit app, go to the **Files/Assets** tab, then click **Apps** on the left side of the screen:
 
+
+
 | English / 英語 | Japanese / 日本語 |
 | --- | --- |
 | Files/Assets sidebar with the Apps button highlighted | Japanese portal sidebar with the Apps button highlighted |
 
 Search for `Japan`, then click **周辺交通情報 / Japan Transit**.
+
+
 
 | English / 英語 | Japanese / 日本語 |
 | --- | --- |
@@ -90,6 +104,8 @@ To show bus arrivals instead, set **Transit Type** to **Bus** and pick a **Bus S
 
 When you're happy with the preview, click **Save**.
 
+
+
 ---
 
 ## Reading the Board
@@ -109,6 +125,8 @@ The train and bus boards use standard Japanese departure\-board wording, with En
 	- **Cancelled (運休)** \- This service was scheduled, but is no longer running.
 	- **Schedule Only (時刻表のみ)** \- The timetable entry, with no live running information available yet.
 
+
+
 | **NOTE** |
 | --- |
 | **Schedule only** is normal, not an error. Live running information isn't published for every service at every moment, and the board falls back to the published timetable rather than showing nothing. |
@@ -127,6 +145,8 @@ The bus board has no separate status column. The expected arrival time carries t
 
 Times follow the Japanese convention of counting past midnight, so a 12:10 am departure appears as `24:10` on the last trains of the day.
 
+
+
 ---
 
 ## Deploying a Japan Transit App
@@ -135,6 +155,8 @@ You can deploy your new Japan Transit app as an individual asset, or as part of 
 
 To get your new asset to a screen, go to the **Screens** tab, find the screen you want, and click **Edit**. Set **Content Type** to **Asset**, then browse or search for your Japan Transit asset and click **Select**.
 
+
+
 | English / 英語 | Japanese / 日本語 |
 | --- | --- |
 | Select Asset dialog with a Japan Transit board previewed and Select highlighted | Japanese Select Asset dialog with a Japan Transit board and Select highlighted |
@@ -142,6 +164,8 @@ To get your new asset to a screen, go to the **Screens** tab, find the screen yo
 Back on the Edit Screen dialog, click **Save**. Your transit board will now display on screen.
 
 It can also be shown in a Playlist or a Schedule \- handy if you want the board up during commuting hours and other content the rest of the day.
+
+
 
 ---
 
@@ -167,11 +191,15 @@ Only the Toei lines are shown. Lines run by other operators at the same station 
 
 Adjust **Speed** under **Display Options** in the asset's settings.
 
+
+
 ---
 
 ## Data Source and Attribution
 
 Departure information comes from the Public Transportation Open Data Center (ODPT). The board shows the required source and licence attribution on screen. The data is provided by the transport operators and ODPT, and is not guaranteed to be accurate or complete.
+
+
 
 ---
 

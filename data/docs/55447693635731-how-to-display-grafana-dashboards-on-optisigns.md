@@ -43,6 +43,8 @@ With the Grafana app, you can show a Grafana dashboard on any OptiSigns screen.
 
 Once it is set up, the dashboard appears by itself. Nobody has to log in on the screen.
 
+
+
 ---
 
 ## What You'll Need
@@ -56,15 +58,21 @@ Once it is set up, the dashboard appears by itself. Nobody has to log in on the 
 
 Depending on your setup, you may also need a service\-account token from Grafana. The next section tells you if you do.
 
+
+
 | **NOTE** |
 | --- |
 | Only team admins can add a Grafana connection. If you are not a team admin, ask one to add it for you. You can still build the app yourself once the connection exists. |
+
+
 
 ---
 
 ## Which Setup Applies to You
 
 OptiSigns works out your setup from the Grafana URL you enter, so there's no need to pick one yourself.
+
+
 
 | Your Grafana | What you enter | Token needed | What the screen shows |
 | --- | --- | --- | --- |
@@ -75,6 +83,8 @@ OptiSigns works out your setup from the Grafana URL you enter, so there's no nee
 | A public dashboard link | The public link | No | The public dashboard |
 
 If your setup needs a token, start with the next section. If it does not, skip ahead to [Add a Grafana Connection in OptiSigns](#AddAGrafanaConnectionInOptiSigns).
+
+
 
 ---
 
@@ -112,9 +122,13 @@ Copy the token and store it somewhere safe. You will paste it into OptiSigns in 
 
 ![Grafana token created dialog with the token value and Copy to clipboard highlighted](https://support.optisigns.com/hc/article_attachments/55447621366163)
 
+
+
 | **IMPORTANT** |
 | --- |
 | **The token is shown only once.** If you lose it, you will need to generate a new one and update your OptiSigns connection. If you set an expiration date, the connection stops working when the token expires. Screens that show screenshots stop updating, and the dashboard list stops loading. Put a reminder in your calendar to replace the token before that date. |
+
+
 
 ---
 
@@ -123,6 +137,8 @@ Copy the token and store it somewhere safe. You will paste it into OptiSigns in 
 Go to **Integrations** under your main menu, then click the **Grafana** tab and click **Add Connection**.
 
 ![OptiSigns Integrations page on the Grafana tab with the Add Connection button highlighted](https://support.optisigns.com/hc/article_attachments/55447637926547)
+
+
 
 | **TIP** |
 | --- |
@@ -135,6 +151,8 @@ Fill in the first two fields:
 
 A line then appears under the URL that names your setup. For some addresses, "**Checking where this Grafana runs…"** shows for a few seconds first.
 
+
+
 | The line under the URL | Your setup |
 | --- | --- |
 | "Grafana Cloud. Screens will render images, with nothing to set up." | [Grafana Cloud](#GrafanaCloud) |
@@ -144,6 +162,8 @@ A line then appears under the URL that names your setup. For some addresses, "**
 | "Public dashboard link. No token needed, and nothing to set up." or "Public dashboard link on your own network." | [Public Dashboard Link](#PublicDashboardLink) |
 
 Follow the section that matches. If the line says our servers can't reach your Grafana, or mentions a login page, follow [Grafana on Your Own Network](#GrafanaOnYourOwnNetwork).
+
+
 
 | **NOTE** |
 | --- |
@@ -161,9 +181,13 @@ Click **Add** to save the connection.
 
 ![Add Grafana Connection form with name, URL, masked service-account token and connection test](https://support.optisigns.com/hc/article_attachments/55447669482259)
 
+
+
 | **NOTE** |
 | --- |
 | Grafana Cloud does not support Live mode. Grafana Cloud tells browsers not to embed its pages, so a screen cannot load it directly. OptiSigns shows it as a screenshot instead. |
+
+
 
 | **TROUBLESHOOTING** |
 | --- |
@@ -176,6 +200,8 @@ This is a Grafana you host yourself that our servers can reach from the internet
 Paste your token into **Service\-account token (Viewer)**. The **Connection test** runs by itself.
 
 Under the result, one line tells you whether your Grafana is ready for Live mode:
+
+
 
 | The line | What it means | What to do |
 | --- | --- | --- |
@@ -221,6 +247,8 @@ When adding a Grafana Connection, you'll need to Allow our IP. The form shows th
 
 ![Add Grafana Connection form for a Grafana behind Cloudflare with the copy button next to the IP address highlighted](https://support.optisigns.com/hc/article_attachments/56227064736275)
 
+
+
 | What is in front of your Grafana | What to add |
 | --- | --- |
 | Cloudflare Access | A **Bypass** rule for the IP on the Access application |
@@ -230,6 +258,8 @@ When adding a Grafana Connection, you'll need to Allow our IP. The form shows th
 Paste your token into **Service\-account token (Viewer)**.
 
 Read the test result. The test runs by itself.
+
+
 
 | The result | What to do |
 | --- | --- |
@@ -241,11 +271,15 @@ Read the test result. The test runs by itself.
 
 ![Connection test showing Connected through OptiSigns' fixed IP with the Image mode and Live mode lines below](https://support.optisigns.com/hc/article_attachments/56227064739347)
 
+
+
 | **NOTE** |
 | --- |
 | If Cloudflare blocks the test, the result includes a **Cloudflare Ray ID**. Give it to whoever manages your Cloudflare account so they can find the block. |
 
 **Can't allow our IP?** Under the test you will see "Can't allow our IP? Screens on an allowed network can load the dashboard directly." Open **Set up Live mode on your Grafana** there and follow [Set Up Live Mode on Your Grafana](#SetUpLiveModeOnYourGrafana). Your screens then load the dashboard themselves, so they need to be on a network your firewall allows.
+
+
 
 | **NOTE** |
 | --- |
@@ -267,6 +301,8 @@ A few things to know:
 - The time range, theme and filters are the ones saved on the public dashboard. To change them, edit the public dashboard in Grafana.
 - Some public links open as a full page on the screen instead of inside the app: links on Grafana Cloud, links on your own network, and links where the test says "Its Grafana forbids framing, so screens will open it as a full page." These play on Android and Windows/Mac players, not in the Web Player.
 
+
+
 ---
 
 ## Set Up Live Mode on Your Grafana
@@ -286,11 +322,15 @@ It turns on two things:
 - JWT authentication, so your Grafana accepts a signed token from OptiSigns instead of a password. Your own Grafana logins are unaffected.
 - Embedding, so the dashboard can load in the OptiSigns preview and in the Web Player.
 
+
+
 | **IMPORTANT** |
 | --- |
 | Make sure to add the whole block, since both parts are needed. If your Grafana also sends a Content\-Security\-Policy, its frame\-ancestors setting has to allow embedding too. |
 
 After the first screen connects, you'll see a user named `optisigns-signage` in your Grafana. That's your OptiSigns screens signing in.
+
+
 
 | **NOTE** |
 | --- |
@@ -298,9 +338,13 @@ After the first screen connects, you'll see a user named `optisigns-signage` in 
 
 If you would rather show screenshots from a self\-hosted Grafana, install Grafana's image renderer service. The bundled renderer plugin was removed in Grafana 13, so the standalone service is the only option on current versions. See [Grafana's image rendering documentation](https://grafana.com/docs/grafana/latest/setup-grafana/image-rendering/). You can then switch the mode under **Advanced** on the app. This is not available for a Grafana on your own network, because our servers cannot reach it to take the screenshot.
 
+
+
 | **NOTE** |
 | --- |
 | OptiSigns asks Grafana to hide its own time picker and variable bar, which needs Grafana 11\.3 or newer. On older versions those controls may still be visible on the screen. |
+
+
 
 ---
 
@@ -330,6 +374,8 @@ Under **Dashboard**, what you see depends on the connection:
 ![Grafana app Dashboard section with a dashboard address pasted into the Dashboard link field](https://support.optisigns.com/hc/article_attachments/56227083628563)
 
 - **Single panel ID (optional)**: leave this blank to show the whole dashboard. Enter a panel's ID to show just that one panel, filling the screen. You can find the ID in Grafana's URL when you view a single panel.
+
+
 
 | **NOTE** |
 | --- |
@@ -363,6 +409,8 @@ The **Advanced** section holds one setting most screens never need.
 
 Click **Save** when you're done. The dialog stays open so you can keep adjusting. Click **Close** when you're finished.
 
+
+
 | **NOTE** |
 | --- |
 | Advanced isn't shown for a Grafana on your own network or for a public dashboard link. |
@@ -374,6 +422,8 @@ Click **Save** when you're done. The dialog stays open so you can keep adjusting
 - For a Grafana on your own network, or an `http://` address, the preview may say **Preview not available**. Click **Open in Browser** from a computer on the same network, or push the app to a device to see it. Your screens can still show the dashboard.
 
 ![Grafana app preview showing the Preview not available card with the Open in Browser button highlighted](https://support.optisigns.com/hc/article_attachments/56227064757523)
+
+
 
 ---
 
@@ -407,6 +457,8 @@ For **Public dashboard links**, the screen shows the public dashboard as Grafana
 
 ### Which Players Are Supported
 
+
+
 | Your setup | Android and Windows/Mac players | Web Player |
 | --- | --- | --- |
 | Screenshots (Grafana Cloud, Behind a firewall) | Yes | Yes |
@@ -414,6 +466,8 @@ For **Public dashboard links**, the screen shows the public dashboard as Grafana
 | Live mode with an `http://` address | Yes | No |
 | Public link shown inside the app | Yes | Yes |
 | Public link shown as a full page | Yes | No |
+
+
 
 ---
 
@@ -499,6 +553,8 @@ Check these first:
 - The service\-account token. If you set an expiration date when you created it, check whether that date has passed. Generate a new token in Grafana and update your OptiSigns connection.
 - Your firewall or Cloudflare rule, if you use OptiSigns' fixed IP. Check that the rule still allows the IP and that your plan is still Pro Plus or Engage.
 - Your Grafana configuration, if you use Live mode. An upgrade or a new deployment can drop the block you added under **Set up Live mode on your Grafana**.
+
+
 
 ---
 

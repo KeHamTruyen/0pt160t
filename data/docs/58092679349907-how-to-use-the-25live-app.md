@@ -18,6 +18,8 @@ The 25Live app shows the published events from your CollegeNET 25Live calendar o
 
 The app only reads your calendar. It never books rooms or changes anything in 25Live.
 
+
+
 ---
 
 ## What You'll Need
@@ -33,6 +35,8 @@ The 25Live app is available on the **Pro Plus Plan** and every higher plan. On a
 
 Each account can have up to **3** 25Live apps at a time. Every team in an account gets its own 3, and a sub\-account counts as its own account. Moving a 25Live app to Trash frees up its spot.
 
+
+
 | **NOTE** |
 | --- |
 | Need more than 3 25Live apps? Contact [support@optisigns.com](mailto:support@optisigns.com) and tell us how you plan to use them. Our Support team can raise the limit for your account. |
@@ -41,9 +45,13 @@ Each account can have up to **3** 25Live apps at a time. Every team in an accoun
 
 When you add your calendar link and click **Apply**, OptiSigns reads the calendar and fills the app's lists with its rooms, event types and organizations. You then choose a layout, narrow down which events appear, and save. From then on, the app checks your calendar for new and changed events on its own schedule, every 15 minutes by default.
 
+
+
 | **TIP** |
 | --- |
 | To control exactly which events reach your signs, ask your 25Live administrator for a Publisher calendar made just for signage. |
+
+
 
 ---
 
@@ -63,11 +71,15 @@ Paste your Publisher calendar link into **Calendar feed link** and click **Apply
 
 ![25Live settings with a Name and calendar link entered and the Apply button highlighted](https://support.optisigns.com/hc/article_attachments/58426098047251)
 
+
+
 | **IMPORTANT** |
 | --- |
 | Only 25Live Publisher links that start with **https://25livepub.collegenet.com/calendars/** can be read. Other calendar links, including **webcal://** links, don't work. |
 
 Next, choose what your sign shows and which events appear, as described below.
+
+
 
 ---
 
@@ -110,6 +122,8 @@ Open **Event Filters** to choose which events appear. After you click **Apply**,
 - **Hide events containing** \- Hides events whose title or organization has a word starting with one of these words.
 
 ![Event Filters section with the Event types list highlighted](https://support.optisigns.com/hc/article_attachments/58426098052115)
+
+
 
 | **NOTE** |
 | --- |
@@ -158,6 +172,8 @@ Your app checks for changes on its own. To pull in a change right away, double\-
 
 ![Saved 25Live app with its calendar link locked and the Refresh Data button highlighted](https://support.optisigns.com/hc/article_attachments/58426065886355)
 
+
+
 ---
 
 ## Showing Your 25Live App on Screens
@@ -175,6 +191,8 @@ Search for your 25Live app, click it, and click **Select**. Then click **Save**.
 ![Select Asset window with the 25Live app selected](https://support.optisigns.com/hc/article_attachments/58426098059795)
 
 You can also add your 25Live app to a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843) or a Schedule, or put it in one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+
+
 
 ---
 
@@ -228,11 +246,15 @@ The app checks your calendar as often as **Check for changes every** says. Click
 
 25Live is a registered trademark of CollegeNET, Inc.
 
+
+
 ---
 
 ## Contact Support
 
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the 25Live app.
+
+
 
 ---
 

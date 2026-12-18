@@ -11,9 +11,13 @@ Last Updated: 2026-11-25T17:03:23Z
 
 If you want to display a Snowflake Dashboard, this can be accomplished with the dedicated Snowflake app within OptiSigns. This article will show how to set that up.
 
+
+
 | **IMPORTANT NOTE** |
 | --- |
 | The Snowflake app only works with ***internal reports*** made using Snowsight, or Streamlit with Snowflake Authentication. Other applications of Snowflake will not work using OptiSigns. |
+
+
 
 ---
 
@@ -23,6 +27,8 @@ If you want to display a Snowflake Dashboard, this can be accomplished with the 
 - Access to Snowflake \- specifically internal reports like Snowsight and Streamlit, with Snowflake Authentication
 - An [OptiSigns\-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported)
 - A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
+
+
 
 ---
 
@@ -55,6 +61,8 @@ Enter the details for your Snowflake site.
 - **Delay Execute 2FA JavaScript \-** Delays execution of JavaScript elements on the 2FA element by a set amount of time, measured in seconds.
 - **Delay Execute JavaScript \-** Delays execution of JavaScript elements on the Snowflake report by a set amount of time, measured in seconds.
 
+
+
 ---
 
 ## Deploying a Snowflake App
@@ -78,6 +86,8 @@ Then, select your created Snowflake Asset:
 Now hit **Save**. Your Snowflake asset will now display on screen. 
 
 You can also deploy it as part of a split screen, allowing you to show other assets at the same time. See how in our [Split Screen app article.](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App) It can also be displayed in a Playlist or Schedule.
+
+
 
 ---
 
@@ -126,6 +136,8 @@ After this step, you should have:
 - 2FA Code
 
 Now your Snowflake asset can be displayed securely.
+
+
 
 ---
 

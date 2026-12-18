@@ -15,9 +15,13 @@ Last Updated: 2026-12-15T17:56:17Z
 
 With the OptiSigns AI Connector, you can update your screens by asking the AI assistant you already use. Tell ChatGPT, Claude or Grok what you want, and it uploads files, builds playlists, sets schedules, pairs screens and pushes content to them for you.
 
+
+
 | **IMPORTANT** |
 | --- |
 | The assistant asks you to confirm before it unpairs a screen, replaces what a screen is playing, or cancels scheduled content. Other changes, such as deleting files, editing playlists and schedules, and pairing screens, happen without a prompt unless your AI assistant asks on its own. Deleted files, playlists, schedules and folders go to Trash in the portal, where you can restore them for 30 days. |
+
+
 
 ---
 
@@ -31,6 +35,8 @@ With the OptiSigns AI Connector, you can update your screens by asking the AI as
 	- The coding agents **Claude Code**, **Codex** or **OpenCode**
 - On ChatGPT Business and Enterprise, or Claude Team and Enterprise, an admin may need to add OptiSigns for you.
 - A web browser for the one\-time sign\-in.
+
+
 
 ---
 
@@ -58,6 +64,8 @@ To add it as a custom MCP server instead, select **Plugins** \> **Add** \> **Add
 
 On [grok.com](https://grok.com), select **Plugins**, then on the **Connectors** tab select **New Connector** \> **Custom**. Enter **OptiSigns** and the Server URL, then select **Add Connector**.
 
+
+
 | **TIP** |
 | --- |
 | AI assistants change their menus often. If a label doesn't match, look in the assistant's settings for Plugins, Connectors or Apps. |
@@ -66,6 +74,7 @@ On [grok.com](https://grok.com), select **Plugins**, then on the **Connectors** 
 
 **Claude Code:** install the OptiSigns plugin, then sign in the first time Claude connects, or type `/mcp` and select **optisigns**.
 
+
 ```
 /plugin marketplace add optisigns/optisigns-claude-plugin
 /plugin install optisigns@optisigns
@@ -73,12 +82,14 @@ On [grok.com](https://grok.com), select **Plugins**, then on the **Connectors** 
 ```
 **Codex:** run these commands. The second one opens your browser to sign in.
 
+
 ```
 codex mcp add optisigns --url https://optisigns-mcp.optisigns.com/mcp
 codex mcp login optisigns
 
 ```
 **OpenCode:** add this to the `mcp` section of `opencode.json`, then run `opencode mcp auth optisigns`:
+
 
 ```
 "optisigns": {
@@ -88,6 +99,7 @@ codex mcp login optisigns
 }
 
 ```
+
 
 ---
 
@@ -105,9 +117,13 @@ To check that it works, start a new chat and ask: "Which playlists are in my acc
 
 One connection covers every team you belong to, and it can't be limited to one team. If you don't name a team, the assistant works in your default team and tells you which one it used.
 
+
+
 | **NOTE** |
 | --- |
 | Before you sign in, some assistants can already answer OptiSigns how\-to questions from the Help Center. Sign in when you want the assistant to work in your account. |
+
+
 
 ---
 
@@ -118,6 +134,8 @@ Each assistant has its own way to send a file to OptiSigns:
 - **ChatGPT** \- Drag the file into the chat. No other setup is needed.
 - **Claude** \- Go to **Settings** \> **Capabilities** and add `transforge-api.optisigns.com` to the allowed domains for code execution, then attach the file to your chat.
 - **Any assistant** \- Paste a public link to the file, such as an image, video or PDF, and ask the assistant to upload it.
+
+
 
 ---
 
@@ -143,6 +161,8 @@ It can add apps such as Weather, World Clock, Website, YouTube and Vimeo, and an
 Use the portal for everything else, such as the Designer and Templates, file start and expiration dates, restoring items from Trash, other device settings and remote commands, and users, teams and billing.
 
 To disconnect an assistant, remove OptiSigns from its settings.
+
+
 
 ---
 
@@ -182,11 +202,15 @@ Add `transforge-api.optisigns.com` to Claude's allowed domains, as described in 
 
 Use the exact names shown in the portal. If errors continue, remove the connector from your assistant, add it again and sign in again.
 
+
+
 ---
 
 ## Contact Support
 
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the AI Connector.
+
+
 
 ---
 

@@ -13,6 +13,8 @@ If you love OptiSigns, why not tell a friend? Invite another business to join, a
 
 Here's how to do it.
 
+
+
 ---
 
 ## Eligibility and Rewards
@@ -29,6 +31,8 @@ These credits are applied toward your next invoice. 
 Your reward is confirmed as soon as the business you referred subscribes to a paid plan. You'll see it as **Pending** on your Refer \& Earn page.
 
 To allow for our standard refund period, each credit is held for **14 days** before it becomes available. After this period, the credit moves from Pending to Earned and is applied to your account automatically.
+
+
 
 ---
 
@@ -50,6 +54,8 @@ Simply input the information requested, or copy/paste your referral link.
 
 When the business you invited subscribes to a paid plan, you'll receive your reward.
 
+
+
 ---
 
 ## Tracking Credit with the Refer \& Earn Page
@@ -57,6 +63,8 @@ When the business you invited subscribes to a paid plan, you'll receive your rew
 On the Refer \& Earn page, you'll be able to track your referrals. Here, it will show you how much credit you've earned, and the status of each business invited.
 
 ![refer & earn page tracker](https://support.optisigns.com/hc/article_attachments/53293607993619)
+
+
 
 ---
 
@@ -92,6 +100,8 @@ No. Self\-referrals and duplicate accounts aren't eligible and won't earn credit
 #### Where can I read the full rules?
 
 See the [OptiSigns Referral Program Terms](https://www.optisigns.com/terms-of-use) (Supplement to the Terms of Use) for the complete details.
+
+
 
 ---
 

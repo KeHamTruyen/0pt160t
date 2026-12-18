@@ -20,6 +20,8 @@ Guests in a hotel lobby, a conference center or an office near the airport may w
 
 Here's how to set it up.
 
+
+
 ---
 
 ## What You'll Need
@@ -29,15 +31,21 @@ Here's how to set it up.
 - A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
 - The airport you want to show. See the coverage note below
 
+
+
 ---
 
 ## Which Airports Are Covered
 
 The app covers more than 300 airports worldwide. You pick one from a searchable list, and the search matches the city, the IATA code (ORD) or the ICAO code (KORD). Because of this, you don't need to know the airport's formal name.
 
+
+
 | **NOTE** |
 | --- |
 | If your airport isn't in the list, it isn't available yet. There's no way to add one from the portal. |
+
+
 
 ---
 
@@ -46,6 +54,8 @@ The app covers more than 300 airports worldwide. You pick one from a searchable 
 Each Flight Schedule asset shows **one** airport and either Departures or Arrivals. To show both, create two assets and put them in a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App) or a playlist.
 
 The board covers flights from about 30 minutes ago to roughly 11 hours ahead, and a flight drops off 15 minutes after its time. There's always something on screen, without the board filling up with flights that have already gone. The large time on each row is what the airline currently **expects**, not the time originally published. The board refreshes itself every few minutes while it's playing.
+
+
 
 ---
 
@@ -68,6 +78,8 @@ Enter the details for your board. The panel on the right previews it as you work
 - **Direction** \- **Departures** or **Arrivals**. One asset shows one or the other, never both.
 
 ![Airport picker searched for ORD, with Chicago O'Hare highlighted in the results](https://support.optisigns.com/hc/article_attachments/55669981519635)
+
+
 
 | **IMPORTANT** |
 | --- |
@@ -98,6 +110,8 @@ When you're happy with it, click **Save** at the bottom right of the dialog.
 
 ![Flight Schedule dialog footer with the Save button highlighted](https://support.optisigns.com/hc/article_attachments/55670027386643)
 
+
+
 ---
 
 ## Reading the Board
@@ -123,11 +137,15 @@ Once the asset is saved, hover it in **Files/Assets** and click **Preview** to s
 	- **Cancelled** \- Flight has been cancelled.
 	- **Diverted** \- Flight has been diverted to another airport.
 
+
+
 | **NOTE** |
 | --- |
 | **Scheduled** means live information hasn't been published for that flight yet \- the time shown is still the airline's scheduled time. Some airports publish far less live data than others, so a board can be mostly **Scheduled** and still be correct. |
 
 If flight information stops arriving, the board keeps showing the last update it received under an amber **Connection lost** banner rather than going blank, and reconnects on its own.
+
+
 
 ---
 
@@ -158,6 +176,8 @@ Back on the Edit Screen dialog the asset you picked appears under **Selected Ass
 Your board will start playing on that screen.
 
 It can also be shown in a Playlist or a Schedule \- useful if you want the board up around check\-out time and other content for the rest of the day.
+
+
 
 ---
 
@@ -193,6 +213,8 @@ Adjust **Page speed** under **Advanced**.
 
 The board hasn't had an update for a while and is showing the last one it received. It reconnects by itself; if it stays up for more than a few hours, contact support.
 
+
+
 ---
 
 ## Related Articles
@@ -201,6 +223,8 @@ The board hasn't had an update for a while and is showing the last one it receiv
 - [Using the Japan Transit App](https://support.optisigns.com/hc/en-us/articles/55640830295187?ref=related)
 - [How to Use Weather Apps in OptiSigns](https://support.optisigns.com/hc/en-us/articles/360017964153?ref=related)
 - [How to Create and Use the Split Screen App](https://support.optisigns.com/hc/en-us/articles/360026559573?ref=related)
+
+
 
 ---
 

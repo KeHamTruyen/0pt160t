@@ -19,6 +19,8 @@ Show what people are saying on X, right on your screens. The X Social app turns 
 
 X Social replaces the old Twitter Wall app. Here's how to set it up.
 
+
+
 ---
 
 ## What You'll Need
@@ -29,6 +31,8 @@ X Social replaces the old Twitter Wall app. Here's how to set it up.
 - A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
 - The X handle or hashtag you want to show. You don't need an X account or to sign in to X in order to display these
 
+
+
 ---
 
 ## How It Works
@@ -38,6 +42,8 @@ Each X Social asset follows **one** source: a single X profile, such as @OptiSig
 Three popular profiles are free on every Standard plan or higher: **@natgeo**, **@uberfacts** and **@sportscenter**. Pick one and it runs, no add\-on needed. Any other profile, and any hashtag, needs the X Social add\-on.
 
 OptiSigns collects new posts from X for you on a regular schedule, and your screens play the posts it has collected. You do not need to sign in to your own X account to show these posts. With the Add\-On, you can display posts from your own account, or any other you wish.
+
+
 
 ---
 
@@ -59,6 +65,8 @@ Enter the details for your wall:
 - **Post source** \- **Profile** to show the posts of one X account, or **Hashtag** to show posts that use one hashtag.
 - **Profile** (Profile post source only) \- Pick one of the free profiles from the list, marked Free (natgeo, sportscenter and uberfacts), or type any X handle, such as OptiSigns or @OptiSigns. A handle you type needs the X Social add\-on. It's 1 to 15 letters, numbers or underscores, and OptiSigns checks it exists on X before it saves.
 - **Hashtag** (Hashtag post source only) \- The hashtag, without the \#. Use letters, numbers and underscores only. Hashtag feeds need the X Social add\-on. Posts with this hashtag will appear on the OptiSigns feed.
+
+
 
 | **IMPORTANT** |
 | --- |
@@ -113,6 +121,8 @@ When you're happy with it, click **Save** at the bottom right of the dialog.
 
 Once the asset is saved, hover it in **Files/Assets** and click **Preview** to see the wall with real posts.
 
+
+
 ---
 
 ## Deploying an X Social App
@@ -130,6 +140,8 @@ Set **Content Type** to **Asset:** 
 ![Content Type dropdown open in Edit Screen, Asset option highlighted](https://support.optisigns.com/hc/article_attachments/55711254202515)
 
 Click **Change**, pick your X Social asset, then click **Save**. Your wall will start playing on that screen.
+
+
 
 ---
 
@@ -153,9 +165,13 @@ The add\-on includes:
 
 If you need more profiles or a larger monthly allowance, contact [support@optisigns.com](mailto:support@optisigns.com).
 
+
+
 | **NOTE** |
 | --- |
 | If you cancel the add\-on, it stays active until the end of the period you've paid for. There's no refund for the rest of that period. |
+
+
 
 ---
 
@@ -185,6 +201,8 @@ Your account has used this month's 1,000 post updates, or the add\-on is no long
 
 New posts are collected up to twice a day, so a post can take several hours to appear. If **Always show new posts** is off, the post also waits for you to approve it in **Moderation**.
 
+
+
 ---
 
 ## Related Articles
@@ -193,6 +211,8 @@ New posts are collected up to twice a day, so a post can take several hours to a
 - [How to Moderate Your Social Media Feeds](https://support.optisigns.com/hc/en-us/articles/4403015887763?ref=related)
 - [How far back or how many posts will be fetched for my Social Walls?](https://support.optisigns.com/hc/en-us/articles/360042424294?ref=related)
 - [How to Use the LinkedIn App](https://support.optisigns.com/hc/en-us/articles/4406180781203?ref=related)
+
+
 
 ---
 

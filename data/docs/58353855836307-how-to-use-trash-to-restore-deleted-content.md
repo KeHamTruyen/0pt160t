@@ -15,11 +15,15 @@ Last Updated: 2026-12-11T18:06:45Z
 
 Content you delete in OptiSigns goes to Trash first, so you can bring it back for 30 days if you change your mind.
 
+
+
 ---
 
 ## What You'll Need
 
 - An OptiSigns account. Trash is included on every plan, including the Free Plan.
+
+
 
 ---
 
@@ -34,9 +38,13 @@ While an item is in Trash, your screens stop showing it:
 - **Content assigned directly to a screen** \- The screen shows its default content instead.
 - **Content inside a playlist, schedule or split screen** \- The item is skipped and everything else keeps playing. When you restore it, it goes back into the same place.
 
+
+
 | **NOTE** |
 | --- |
 | Files in Trash still count toward your account's storage until they are permanently deleted. To free up the space right away, delete them forever. |
+
+
 
 ---
 
@@ -52,11 +60,15 @@ To move a folder to Trash, also tick **I understand this moves the folder and ev
 
 To move several items at once, tick the checkbox on each one, then click **Move to Trash** in the bar that appears at the bottom of the page.
 
+
+
 | **TIP** |
 | --- |
 | If you tick **Don't show me this again** in the confirmation window, items go to Trash without asking. To get the confirmation back, open **Personal Profile** and turn on **Confirm before moving items to Trash**. This setting only applies to the browser you change it in. |
 
 ![Personal Profile Confirmations card with the Confirm before moving items to Trash toggle highlighted](https://support.optisigns.com/hc/article_attachments/58353856013075)
+
+
 
 ---
 
@@ -76,9 +88,13 @@ To put an item somewhere else, tick it and click **Move…**, then pick a folder
 
 ![Trash with one item selected and the Restore button highlighted in the bar with Move… and Delete forever](https://support.optisigns.com/hc/article_attachments/58353884686355)
 
+
+
 | **NOTE** |
 | --- |
 | Inside a deleted folder, you can only use **Move…** and **Delete forever**. To restore the whole folder, go back to the top of Trash and restore the folder itself. |
+
+
 
 ---
 
@@ -90,9 +106,13 @@ Both actions ask you to confirm, because they cannot be undone.
 
 ![Empty trash confirmation saying it permanently deletes all items in Trash, with the Empty trash button highlighted](https://support.optisigns.com/hc/article_attachments/58353856287507)
 
+
+
 | **IMPORTANT** |
 | --- |
 | Content deleted through the OptiSigns API, or from the classic portal, skips Trash and is deleted permanently straight away. |
+
+
 
 ---
 
@@ -102,6 +122,8 @@ Every user can open Trash, but what you see depends on your role:
 
 - **Owner and Super Admin** \- See every item in Trash and can restore, move or delete any of them.
 - **All other roles** \- See only items you deleted yourself. **Empty trash** only deletes your own items.
+
+
 
 ---
 
@@ -123,11 +145,15 @@ On the Free Plan, a playlist can only hold a limited amount of content. If resto
 
 Files in Trash still use storage. Open Trash and click **Delete forever** on the files, or **Empty trash**, to free the space right away.
 
+
+
 ---
 
 ## Contact Support
 
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with Trash.
+
+
 
 ---
 

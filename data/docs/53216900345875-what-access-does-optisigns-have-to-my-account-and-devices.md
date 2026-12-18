@@ -14,6 +14,8 @@ Your content, screens, and account are yours. OptiSigns is built so you keep con
 
 This article explains exactly what our team can and can't do.
 
+
+
 ---
 
 ## The Basics
@@ -32,6 +34,8 @@ Connections are encrypted. Every access and every change is logged, auditable, a
 
 And, critically, we never rent or sell your data.
 
+
+
 ---
 
 ## Why our Team Might Access Your Account
@@ -43,6 +47,8 @@ When you open a support request, or when a device goes offline, our team uses co
 All this occurs with your explicit approval.
 
 Our method pairs purpose\-bound access with logging and customer control, which is the industry standard.
+
+
 
 ---
 
@@ -58,6 +64,8 @@ To turn on Remote Support Access, go to **Preferences** in your Account tab:
 
 What we can't access: the screen shows the content you've chosen to display publicly. It is not a camera, and we cannot collect your passwords or personal information from the device.
 
+
+
 ---
 
 ## How you Stay in Control
@@ -66,6 +74,8 @@ What we can't access: the screen shows the content you've chosen to display publ
 - **SecureLink (the secure connection):** on by default so we can support the hardware we sold you. If your organization needs it fully disabled, contact us and we'll turn it off for your account.
 	- Note that this removes remote support for those devices, so we'll no longer be able to diagnose or fix them remotely.
 - **Your own team's access:** you decide who on *your* side can view and change things, using [Roles](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles), [Teams](https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels), and [Folder Security](https://support.optisigns.com/hc/en-us/articles/360044600474-Folder-Level-Permissions).
+
+
 
 ---
 
@@ -110,6 +120,8 @@ No. We never sell or rent your data.
 ### Still have questions?
 
 Contact us at [support@optisigns.com](mailto:support@optisigns.com).
+
+
 
 ---
 

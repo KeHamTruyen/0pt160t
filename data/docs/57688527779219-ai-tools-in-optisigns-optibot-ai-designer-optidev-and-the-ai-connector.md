@@ -15,6 +15,8 @@ Last Updated: 2026-12-15T17:46:47Z
 
 OptiSigns has four AI tools. Each one does a different job: getting help, designing content, building apps, or managing your screens from the AI assistant you already use. You choose which ones to use, and you can turn them off.
 
+
+
 ---
 
 ## AI Tools at a Glance
@@ -24,9 +26,13 @@ OptiSigns has four AI tools. Each one does a different job: getting help, design
 - **OptiDev** \- Describe an app, kiosk or interactive display in plain words, and OptiDev builds it for your screens.
 - **AI Connector** \- Lets ChatGPT, Claude or Grok manage your OptiSigns content, playlists, schedules and screens for you.
 
+
+
 | **NOTE** |
 | --- |
 | No AI tool changes your account without asking you first. OptiBot and the AI Connector both ask for your approval before they change, delete or replace anything. |
+
+
 
 ---
 
@@ -48,6 +54,8 @@ Whenever OptiBot wants to change something, it shows an **Action requires your a
 
 What OptiBot can do depends on your role. Users with **Read Only** or **Content Proposal** roles can ask questions and look things up, but OptiBot won't make changes for them. Only the **Account Owner** and **Super Admins** can use OptiBot to send commands to a device.
 
+
+
 ---
 
 ## AI Designer: Create Designs from a Description
@@ -64,6 +72,8 @@ Type your idea in the **Describe your idea...** box. For example: *"Weekly lunch
 
 AI Designer creates your designs in under 30 seconds. Pick the one you like to open it in the Designer, where you can change any text, image or color before you add it to a playlist. For ideas to start from, see **Explore AI Prompts**.
 
+
+
 | **TIP** |
 | --- |
 | AI can make mistakes. Check names, prices, dates and spelling before a design goes on screen. |
@@ -72,9 +82,13 @@ You can also ask OptiBot to make a design. It creates three versions and gives y
 
 The Designer's **Background Remover** also uses AI. It removes an image's background right in your web browser, so the image never leaves your computer. To learn more, see [Explore Designer 2\.0 New Features](https://support.optisigns.com/hc/en-us/articles/41432385864595).
 
+
+
 | **NOTE** |
 | --- |
 | AI designs open in Designer 2\.0 or the New Designer. If your account still uses the classic Designer, the portal asks you to switch to Designer 2\.0 first. |
+
+
 
 ---
 
@@ -90,6 +104,8 @@ OptiDev is an add\-on with a 14\-day free trial, and the trial includes monthly 
 
 For trial details, AI credits and pricing, see [OptiDev Add\-on \- Free Trial and Pricing](https://support.optisigns.com/hc/en-us/articles/54095075680275).
 
+
+
 ---
 
 ## AI Connector: Manage OptiSigns from ChatGPT, Claude or Grok
@@ -103,6 +119,8 @@ The connector is turned on and off for the whole account in **Settings** \> **Pr
 ![Preferences, General section, with the Enable AI connector (MCP) checkbox highlighted](https://support.optisigns.com/hc/article_attachments/57688511186451)
 
 To add OptiSigns to your assistant and sign in, see [Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector](https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector).
+
+
 
 ---
 
@@ -134,6 +152,8 @@ There isn't a single switch that turns off every AI tool. Each tool is controlle
 ### Is AI Analytics an AI Tool?
 
 No. In **AI Analytics**, the **AI Add\-on** and the **AI Camera** app, "AI" stands for **Audience Intelligence**. It counts viewers anonymously on the device itself and isn't one of the AI tools in this article. To learn more, see [AI Camera FAQs](https://support.optisigns.com/hc/en-us/articles/360058259834).
+
+
 
 ---
 

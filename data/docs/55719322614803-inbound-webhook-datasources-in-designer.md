@@ -15,6 +15,8 @@ Last Updated: 2026-11-25T17:02:55Z
 
 Most DataSources in Designer go out and fetch your data on a schedule. An **Inbound Webhook** works the other way round. Your own system sends data to a private URL the moment something happens, and your screens show it within seconds. You don't need a spreadsheet, a polling interval or a manual refresh.
 
+
+
 ---
 
 ## How It Works
@@ -26,9 +28,13 @@ Each Inbound Webhook DataSource runs in one of two display modes, which you choo
 - **State** \- Replace the whole value each time. Every request overwrites what was there before, and nothing expires on its own. Use it for things that have one current value, such as a KPI, a total, a menu, a roster or a scoreboard.
 - **Event** \- Append each row. Every request adds to the feed, newest first, and every row expires automatically after a set time. Use it for things that happen, such as new orders, alerts, check\-ins or a "now serving" number.
 
+
+
 | **IMPORTANT** |
 | --- |
 | Display mode is fixed once the DataSource exists. To use the other mode, create a new DataSource. |
+
+
 
 ---
 
@@ -37,6 +43,8 @@ Each Inbound Webhook DataSource runs in one of two display modes, which you choo
 - An OptiSigns **Pro Plus,** **Engage**, or **Enterprise** plan. Inbound Webhooks are part of Dynamic Data Mapping. On other plans, the DataSource panel shows "Dynamic Data Mapping is available for Pro Plus \& Enterprise plan".
 - A design open in [Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379). The steps below are the same in the New Designer.
 - A system that can send an HTTP "POST" or "PUT" with a JSON body.
+
+
 
 ---
 
@@ -61,6 +69,7 @@ Click **Generate Webhook**.
 
 Designer creates the DataSource and shows its **Webhook URL (key included)** and its **Key**. Click the copy icon next to the URL and paste it into the system that will send the data. The URL looks like this:
 
+
 ```
 https://smallapp.optisigns.com/api/request-apis/dataSourceDatas/<DataSource ID>/webhook?key=<your key>
 
@@ -68,6 +77,8 @@ https://smallapp.optisigns.com/api/request-apis/dataSourceDatas/<DataSource ID>/
 Below the Key, a status line tells you what has arrived so far. It starts as "No delivery yet. Point your sender at the URL above." and, once data comes in, shows the time of the **Last delivery** and whether its rows are still live on screen.
 
 ![Webhook URL and Key, blurred, with the URL copy icon highlighted and the Last delivery status line below](https://support.optisigns.com/hc/article_attachments/57745029349651)
+
+
 
 | **IMPORTANT** |
 | --- |
@@ -93,6 +104,8 @@ Drag a field from the DataSource card onto the canvas. Designer asks "Would you 
 
 Save the design and push it to your screens. For more on laying out repeated data, see [How to Set Up Dynamic Data Mapping with OptiSync](https://support.optisigns.com/hc/en-us/articles/29217646663187).
 
+
+
 ---
 
 ## Send Data to Your Webhook
@@ -112,6 +125,7 @@ What each request does depends on the display mode:
 
 For example, this request adds one order to an Event feed:
 
+
 ```
 curl -X POST "https://smallapp.optisigns.com/api/request-apis/dataSourceDatas/<DataSource ID>/webhook?key=<your key>" \
   -H "Content-Type: application/json" \
@@ -119,6 +133,7 @@ curl -X POST "https://smallapp.optisigns.com/api/request-apis/dataSourceDatas/<D
 
 ```
 To add several rows in one request, send a JSON array:
+
 
 ```
 [
@@ -129,6 +144,8 @@ To add several rows in one request, send a JSON array:
 ```
 To replace every row with `PUT`, send an array like the one above, or wrap it as `{"data": [ ... ]}`.
 
+
+
 | **NOTE** |
 | --- |
 | With `POST`, a body shaped `{"data": [ ... ]}` is treated as one row with a field called `data`. To send several rows with `POST`, send a plain array. |
@@ -136,6 +153,7 @@ To replace every row with `PUT`, send an array like the one above, or wrap it as
 ### Set an Expiry on Individual Rows
 
 In Event mode, each row expires after the DataSource's **Default expire after** time. To give one row its own lifetime, add `__opti_ttl` with a number of seconds:
+
 
 ```
 {"alert": "Lane 3 closed", "__opti_ttl": 300}
@@ -148,6 +166,8 @@ Expired rows stop showing on your screens straight away. In Designer, they stay 
 
 When a feed has no live rows left, your screens follow the DataSource's **Empty Data Handling** setting.
 
+
+
 | **TIP** |
 | --- |
 | Avoid starting your own field names with \_\_opti\_. That prefix is reserved for OptiSigns, so fields that use it are not shown in Designer. |
@@ -155,6 +175,7 @@ When a feed has no live rows left, your screens follow the DataSource's **Empty 
 ### Send the Key in a Header
 
 The URL Designer gives you carries the key in the query string (?key\=...). If your sender lets you set custom headers, you can remove ?key\=... from the URL and send the key in an X\-Webhook\-Key header instead. Web servers and tools often log full URLs, so keeping the key out of the URL means it won't end up in those logs.
+
 
 ```
 curl -X POST "https://smallapp.optisigns.com/api/request-apis/dataSourceDatas/<DataSource ID>/webhook" \
@@ -180,9 +201,13 @@ For scale, a typical e\-commerce order notification is 10 to 40 KB, so one order
 
 A request over a limit is rejected as a whole, and nothing from it is saved. Rows are never cut off partway.
 
+
+
 | **IMPORTANT** |
 | --- |
 | A payload that passes **Detect columns** or **Listen for a delivery** can still be too large to deliver. Check your real payload size against the limits above, especially for large records such as full e\-commerce orders. |
+
+
 
 ---
 
@@ -191,6 +216,8 @@ A request over a limit is rejected as a whole, and nothing from it is saved. Row
 To see your Webhook URL again, rename the DataSource, or change its Event settings, open the **DataSources** panel and click your DataSource to open its card. Click the **⋮** menu on the card and click **Edit Settings**. The **Edit DataSource** dialog opens with the same fields you set up, plus the URL, the Key and the latest delivery.
 
 ![Inbound Webhook DataSource card with its menu open and Edit Settings highlighted](https://support.optisigns.com/hc/article_attachments/57745051113875)
+
+
 
 ---
 
@@ -224,6 +251,8 @@ The status code and the message in the response tell you why:
 - **429 Too many requests** \- You sent more than 120 requests in a minute. Slow down, or send several rows in one request instead.
 - **400** \- The body isn't valid JSON or isn't a shape the webhook accepts (for example, a `PUT` with a single object instead of a list), it has more rows than the feed can hold, or one row is over 64 KB. The message says which.
 - **503 Inbound Webhook is temporarily disabled** \- The service is paused on our side. Try again later, and contact support if it continues.
+
+
 
 ---
 

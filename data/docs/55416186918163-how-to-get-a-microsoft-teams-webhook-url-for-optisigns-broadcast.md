@@ -14,6 +14,8 @@ Last Updated: 2026-11-25T17:10:49Z
 
 To deliver an OptiSigns Broadcast to a Microsoft Teams channel, OptiSigns needs a Workflows webhook URL for that channel. You create it once in Teams using the built\-in Workflows app, then paste it into your broadcast.
 
+
+
 ---
 
 ## What You'll Need
@@ -21,9 +23,13 @@ To deliver an OptiSigns Broadcast to a Microsoft Teams channel, OptiSigns needs 
 - Permission to add workflows to the Teams channel. If **Workflows** isn't available on the channel menu, ask your Microsoft 365 administrator.
 - An OptiSigns account with Broadcast. See [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331) for what Broadcast is and which plans include it.
 
+
+
 | **TIP** |
 | --- |
 | The workflow runs under the account that creates it. For a broadcast you expect to keep running, create the workflow with an account that will keep access to the channel — a shared or service account rather than a personal one. |
+
+
 
 ---
 
@@ -47,9 +53,13 @@ When Teams confirms the workflow was created, select **Copy webhook link**.
 
 The URL starts with https:// and contains /workflows/.
 
+
+
 | **IMPORTANT** |
 | --- |
 | Keep this URL private. Anyone who has it can post messages to your channel. To revoke it, delete the workflow in Teams and create a new one. |
+
+
 
 ---
 
@@ -60,11 +70,15 @@ The URL starts with https:// and contains /workflows/.
 3. Paste the URL into the **Teams webhook URL** field, select **Done**, then save the broadcast.
 4. Use **Run now** on the broadcast's **...** menu to confirm that a card appears in the channel.
 
+
+
 ---
 
 ## What Appears in Teams
 
 Each run posts a card carrying the broadcast name, the snapshot images, and an **Update broadcast settings** button that opens that broadcast back in OptiSigns.
+
+
 
 ---
 
@@ -81,6 +95,8 @@ The workflow may have been turned off or deleted, or its owner may have lost acc
 #### **No card appeared, but the run succeeded.**
 
 Check that you're looking at the channel chosen when the workflow was created, and that the workflow wasn't later edited to post somewhere else.
+
+
 
 ---
 

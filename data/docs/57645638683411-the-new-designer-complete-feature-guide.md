@@ -15,9 +15,13 @@ Last Updated: 2026-11-25T17:20:22Z
 
 The New Designer is OptiSigns' new design editor, and our most feature\-rich app: you can build complete signs, from a quick announcement to a data\-driven menu board, right inside the OptiSigns portal. This guide walks through every part of it.
 
+
+
 | **NOTE** |
 | --- |
 | The New Designer is on by default for accounts created from November 2026, and is rolling out to existing accounts over the coming months. If your Designer looks different from the screenshots here, your account is still on Designer 2\.0\. Designs made in the New Designer can't be opened in Designer 2\.0, so keep them in their own folder if your team uses both. |
+
+
 
 ---
 
@@ -58,6 +62,8 @@ Clicking **More** opens a menu with additional actions, including **Cut**, **Cop
 ![The More menu for a selected element, showing Cut, Copy, Layer and Align Elements](https://support.optisigns.com/hc/article_attachments/57645670680083)
 
 Elements can be moved, resized, rotated, deleted, and more from here.
+
+
 
 ---
 
@@ -126,6 +132,8 @@ Hitting the **Close** button will close the design. If this button is clicked be
 ![The Unsaved changes popup with Keep Editing, Discard Changes and Save Changes](https://support.optisigns.com/hc/article_attachments/57645671931923)
 
 This gives you the option to **Keep Editing**, **Discard Changes**, or **Save Changes** and close.
+
+
 
 ---
 
@@ -266,6 +274,8 @@ The **Page** tab animates the whole design, and the **Element** tab animates the
 
 The **Undo** option undoes the last action. If this button is pushed in error, the **Redo** button will fix it.
 
+
+
 | **NOTE** |
 | --- |
 | Undo can also be performed with **Ctrl\+Z** on Windows or **Cmd\+Z** on a Mac. Redo can be performed with **Ctrl\+Shift\+Z** or **Ctrl\+Y** on Windows, or **Cmd\+Shift\+Z** or **Cmd\+Y** on a Mac. |
@@ -307,6 +317,8 @@ Select a photo, then click **Background Remover** to remove its background. Revi
 To group elements, select more than one, then click **Group**. Grouped elements move and resize together. Click **Ungroup** to separate them again.
 
 ![A text element and a shape selected together, with the Group option](https://support.optisigns.com/hc/article_attachments/57645712014867)
+
+
 
 ---
 
@@ -361,6 +373,8 @@ The next three buttons turn the **design grid**, the **rulers**, and **snapping*
 **View settings** lets you fine\-tune these tools: the grid size, rulers and guides, what elements **Snap to**, **Safe areas** for screens that crop the edges, and a **Legibility check** that flags text too small to read at a set screen size and viewing distance.
 
 ![The View settings panel with Grid, Rulers and guides, Snap to and Safe areas](https://support.optisigns.com/hc/article_attachments/57645704794003)
+
+
 
 ---
 
@@ -450,6 +464,8 @@ A **Repeater** shows a list from a data source, with the same layout repeated fo
 - **Guideline** \- Your brand fonts and colors are shown first, but nothing is removed.
 - **Enforce** \- Only your brand fonts and colors can be used.
 
+
+
 ---
 
 ## Keyboard Shortcuts
@@ -459,6 +475,8 @@ Press **?** to see every keyboard shortcut in the New Designer:
 ![The Keyboard shortcuts window](https://support.optisigns.com/hc/article_attachments/57645723365651)
 
 On a Mac, shortcuts use **Cmd**. On Windows, they use **Ctrl**. Shortcuts don't work while you're typing in a panel field.
+
+
 
 ---
 

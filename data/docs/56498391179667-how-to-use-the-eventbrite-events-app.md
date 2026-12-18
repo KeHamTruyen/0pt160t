@@ -14,6 +14,8 @@ With the Eventbrite Events app, it's possible to display upcoming events from Ev
 
 Let's get started.
 
+
+
 ---
 
 ## What You'll Need
@@ -22,6 +24,8 @@ Let's get started.
 - Either an Eventbrite account with an organizer profile, or the public Eventbrite link of the event, organizer or venue you want to show
 - An [OptiSigns\-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
 - A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
+
+
 
 ---
 
@@ -54,6 +58,8 @@ An **Advanced** section is also available with this option:
 
 - **Include unlisted (private link) events** \- Check this box to also show events you've set as unlisted on Eventbrite.
 
+
+
 | **NOTE** |
 | --- |
 | The Eventbrite account you sign in with needs an organizer profile. If it doesn't have one, you'll see **Couldn't connect Eventbrite**. Set up an organizer profile on eventbrite.com, then try again. |
@@ -67,9 +73,13 @@ Click **Use public events**. Fill in the following:
 
 ![Eventbrite Events form with the Name and Eventbrite link fields filled in, and the Display section below](https://support.optisigns.com/hc/article_attachments/56498376547091)
 
+
+
 | **NOTE** |
 | --- |
 | Eventbrite has no "events near me" search, so the app shows whatever the link you paste points to. |
+
+
 
 ---
 
@@ -122,9 +132,13 @@ Now hit **Save**. You'll have created an Eventbrite Events app, and it will appe
 
 ![New Eventbrite Events asset shown in Files/Assets](https://support.optisigns.com/hc/article_attachments/56498355272595)
 
+
+
 | **TIP** |
 | --- |
 | The **Preview** appears once the app is saved. Double\-click your Eventbrite Events app in **Files/Assets** to reopen it. Any changes you make there show up right away in the preview. |
+
+
 
 ---
 
@@ -145,6 +159,8 @@ The **Select Asset** window will open. Search for your Eventbrite Events app, cl
 Back in **Edit Screen**, hit **Save**. Your events will now display on your screen.
 
 Your Eventbrite Events app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+
+
 
 ---
 

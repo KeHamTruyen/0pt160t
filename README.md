@@ -43,8 +43,10 @@ Without a mounted data directory this creates a separate store.
 - Gemini splits Markdown into windows of up to 300 whitespace tokens with 40 tokens of overlap to keep adjacent steps together. `files_uploaded` counts active imports; `chunks_estimated` models those windows locally, not a verified embedding count. Logs also include added, updated and skipped.
 - The CLI checks grounding for each step, uses article URLs from state and declines when supporting citations are missing. This does not prove factual correctness.
 
-### Assistant checks
+### AI Studio
 
 ![AI Studio: YouTube setup with source URL](Screenshot_18-12-2026_222948_aistudio.google.com.jpeg)
 
-[Python File Search: cited answer and refusal](<Screenshot 2026-12-18 222811.png>) · [Previous demo](represent.mp4)
+### Terminal: Gemini File Search
+
+![Python CLI: YouTube answer with citation and refusal of an unrelated question](<Screenshot 2026-12-18 222811.png>)

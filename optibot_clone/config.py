@@ -11,9 +11,9 @@ class Settings:
     article_locale: str = "en-us"
     max_articles: int = 30
     required_article_ids: tuple[int, ...] = (360051014713,)
-    chunk_size: int = 1200
-    chunk_overlap: int = 180
-    gemini_model: str = "gemini-2.5-flash"
+    chunk_size: int = 300
+    chunk_overlap: int = 40
+    gemini_model: str = "gemini-3.5-flash-lite"
     gemini_file_search_embedding_model: str = "models/gemini-embedding-001"
     file_search_store_name: str = ""
     file_search_store_display_name: str = "optibot-support-docs"

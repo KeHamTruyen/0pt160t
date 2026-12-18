@@ -9,7 +9,7 @@ def main() -> None:
         "Run complete: "
         f"added={result['added']} updated={result['updated']} "
         f"skipped={result['skipped']} files_uploaded={result['files_uploaded']} "
-        f"chunks_indexed={result['chunks_indexed']} "
+        f"chunks_estimated={result['chunks_estimated']} "
         f"file_search_store={result['file_search_store_name']}"
     )
 

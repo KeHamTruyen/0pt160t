@@ -13,4 +13,6 @@ def read_json(path: str) -> dict[str, Any]:
 def write_json(path: str, payload: dict[str, Any]) -> None:
     file_path = Path(path)
     file_path.parent.mkdir(parents=True, exist_ok=True)
-    file_path.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+    temporary = file_path.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+    temporary.replace(file_path)

@@ -75,11 +75,10 @@ def fetch_article_by_id(base_url: str, article_id: int) -> Article:
 
 def article_to_markdown(article: Article) -> str:
     soup = BeautifulSoup(article.html, "html.parser")
-    for tag in soup(["script", "style", "nav", "footer"]):
+    for tag in soup.select("script, style, nav, footer, .advertisement, .ad, [role=navigation]"):
         tag.decompose()
 
     body = html_to_markdown(str(soup), heading_style="ATX", bullets="-").strip()
-    body = re.sub(r"\n{3,}", "\n\n", body)
 
     return (
         f"# {article.title}\n\n"

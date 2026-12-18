@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!main.py
+!ask.py
+!optibot_clone/
+!optibot_clone/*.py
+optibot_clone/__pycache__/

@@ -1,77 +1,50 @@
 # 0PT160T
 
-OptiBot mini-clone ingestion job. It scrapes OptiSigns Help Center articles, saves clean Markdown, imports changed docs into a Gemini File Search Store, and logs added/updated/skipped counts.
+Python 3.11 ingestion job and support CLI using Gemini File Search.
 
-## Setup
+### Local setup (Windows PowerShell)
 
-```bash
+```powershell
 python -m venv .venv
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-copy .env.sample .env
-```
-
-Set `GEMINI_API_KEY` in `.env`. Do not commit `.env`.
-
-## Run
-
-```bash
+Copy-Item .env.sample .env -NoClobber
+# Set GEMINI_API_KEY in .env before ingestion.
 python main.py
 python ask.py "How do I add a YouTube video?"
+python -m unittest discover -s tests -v
 ```
 
-Docker one-shot job:
+Tests run offline. Leave `FILE_SEARCH_STORE_NAME` blank for automatic setup.
+The first v2 run creates a **new store** and reindexes once because legacy
+state lacks document IDs. The old store is not deleted. Indexing may incur charges.
+Use a dedicated empty store if setting an explicit name.
 
-```bash
+### Docker
+
+After local ingestion, reuse the same state in Windows CMD:
+
+```sh
 docker build -t 0pt160t .
-docker run --rm -e API_KEY=YOUR_GEMINI_KEY 0pt160t
+docker run --rm --env-file .env -v "%cd%\data:/app/data" 0pt160t
 ```
 
-Outputs:
+For a fresh one-shot run with an exported key: `docker run --rm -e API_KEY 0pt160t`.
+Without a mounted data directory this creates a separate store.
 
-- Markdown docs: `data/docs/*.md`
-- Delta state and File Search Store name: `data/state/articles.json`
-- Last run artifact: `data/logs/last_run.json`
+### Daily ingestion
 
-## Ingestion
+[GitHub Actions runs](https://github.com/KeHamTruyen/0pt160t/actions/workflows/daily-ingest.yml)
+· [Last successful run data](data/logs/last_run.json). Set the repository secret
+`GEMINI_API_KEY`, enable Actions and allow workflow writes. Runs daily at 07:00 UTC or manually.
 
-- Pulls 30 latest articles from `support.optisigns.com` plus required sanity-check article `360051014713`.
-- Converts article HTML to Markdown while preserving headings, code blocks, and links.
-- Detects deltas with SHA-256 content hashes.
-- Uploads only new/updated Markdown files with Gemini `upload_to_file_search_store`.
-- Gemini File Search Store handles managed RAG indexing; local chunk counts use Markdown headings plus `CHUNK_SIZE` / `CHUNK_OVERLAP`.
+- Fetch 30 published Zendesk articles plus YouTube if absent. Normalize HTML to Markdown in `data/docs`.
+- Compare SHA-256 and chunk settings against `data/state/articles.json`. Upload changes via API, verify active status, checkpoint the new ID, then retire the old ID. Retry pending deletions on the next run.
+- Gemini splits Markdown into windows of up to 300 whitespace tokens with 40 tokens of overlap to keep adjacent steps together. `files_uploaded` counts active imports; `chunks_estimated` models those windows locally, not a verified embedding count. Logs also include added, updated and skipped.
+- The CLI checks grounding for each step, uses article URLs from state and declines when supporting citations are missing. This does not prove factual correctness.
 
-Latest local run: `added=0 updated=0 skipped=31 files_uploaded=0 chunks_indexed=0`.
+### Assistant checks
 
-## Assistant
+![AI Studio: YouTube setup with source URL](Screenshot_18-12-2026_222948_aistudio.google.com.jpeg)
 
-System prompt:
-
-```text
-You are OptiBot, the customer-support bot for OptiSigns.com.
-• Tone: helpful, factual, concise.
-• Only answer using the uploaded docs.
-• Max 5 bullet points; else link to the doc.
-• Cite up to 3 "Article URL:" lines per reply.
-```
-
-Sample screenshot:
-
-![Assistant answer with citation](<Screenshot 2026-07-04 151401.png>)
-
-Demo video: [represent.mp4](represent.mp4)
-
-## Daily Job
-
-GitHub Actions workflow: `.github/workflows/daily-ingest.yml`.
-
-Setup:
-
-1. Push this repo to GitHub.
-2. Add repository secret `GEMINI_API_KEY`.
-3. Run `Actions > Daily OptiBot Ingest > Run workflow`.
-4. The schedule runs daily at `07:00 UTC`.
-
-Daily job logs/artifact: https://github.com/KeHamTruyen/0pt160t/actions/runs/28700984673/job/85118847508
-
-Optional Render cron deployment is included in `render.yaml`.
+[Python File Search: cited answer and refusal](<Screenshot 2026-12-18 222811.png>) · [Previous demo](represent.mp4)

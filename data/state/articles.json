@@ -464,9 +464,24 @@
       "title": "How to Use Trash to Restore Deleted Content",
       "updated_at": "2026-12-11T18:06:45Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+    },
+    "59039625496211": {
+      "chunking_config": {
+        "white_space_config": {
+          "max_overlap_tokens": 40,
+          "max_tokens_per_chunk": 300
+        }
+      },
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59039625496211forgotyourpas-265hff6p6r6h",
+      "hash": "b70f80aba285aea62f8d6680e39cd57a746471846b28da3e37752c056dcd09cb",
+      "path": "data/docs/59039625496211-forgot-your-password-or-didn-t-get-the-reset-email.md",
+      "slug": "59039625496211-forgot-your-password-or-didn-t-get-the-reset-email",
+      "title": "Forgot Your Password or Didn't Get the Reset Email",
+      "updated_at": "2026-12-28T17:10:52Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email"
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
-  "generated_at": "2026-12-27T14:10:56.748923+00:00",
+  "generated_at": "2026-12-28T17:28:07.994805+00:00",
   "version": 2
 }

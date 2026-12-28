@@ -1,17 +1,31 @@
 {
-  "added": 0,
-  "articles": [],
+  "added": 1,
+  "articles": [
+    {
+      "chunks_estimated": 5,
+      "file_search": {
+        "display_name": "59039625496211-forgot-your-password-or-didn-t-get-the-reset-email.md",
+        "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59039625496211forgotyourpas-265hff6p6r6h",
+        "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
+        "operation_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/upload/operations/59039625496211forgotyourpas-265hff6p6r6h"
+      },
+      "id": 59039625496211,
+      "status": "added",
+      "title": "Forgot Your Password or Didn't Get the Reset Email",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email"
+    }
+  ],
   "chunking_config": {
     "white_space_config": {
       "max_overlap_tokens": 40,
       "max_tokens_per_chunk": 300
     }
   },
-  "chunks_estimated": 0,
+  "chunks_estimated": 5,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
-  "files_uploaded": 0,
-  "finished_at": "2026-12-27T14:10:57.803907+00:00",
-  "skipped": 31,
-  "started_at": "2026-12-27T14:10:55.487595+00:00",
+  "files_uploaded": 1,
+  "finished_at": "2026-12-28T17:28:08.594744+00:00",
+  "skipped": 30,
+  "started_at": "2026-12-28T17:28:00.401775+00:00",
   "updated": 0
 }

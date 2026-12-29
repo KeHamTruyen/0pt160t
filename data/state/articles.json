@@ -127,12 +127,12 @@
           "max_tokens_per_chunk": 300
         }
       },
-      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/53497007807251devicemanagem-h4wvf4h162ul",
-      "hash": "ef57d475ea3b95666a5083c28441aa8f4ca70907600439f582f3644304f431c5",
-      "path": "data\\docs\\53497007807251-device-management-and-mass-provisioning.md",
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/53497007807251devicemanagem-axku4119yxpi",
+      "hash": "33e10c5235f343ce1b052c040469d922159c0ad2430d0280e944f082cfc047f7",
+      "path": "data/docs/53497007807251-device-management-and-mass-provisioning.md",
       "slug": "53497007807251-device-management-and-mass-provisioning",
       "title": "Device Management and Mass Provisioning",
-      "updated_at": "2026-11-25T17:47:47Z",
+      "updated_at": "2026-12-28T22:04:49Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning"
     },
     "53952018650515": {
@@ -202,12 +202,12 @@
           "max_tokens_per_chunk": 300
         }
       },
-      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/55447693635731howtodisplayg-v9fdo11rw6iz",
-      "hash": "fe1363de795590984589cc22a7f52fc3b6a8c6bfaf7fbec0d3a3df89bcc656ed",
-      "path": "data\\docs\\55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/55447693635731howtodisplayg-yk3phfp00ry2",
+      "hash": "1a8a30f03e5ad2a457e5c85cf85bf3f3eb335accb067181266db9b87ff413642",
+      "path": "data/docs/55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
       "slug": "55447693635731-how-to-display-grafana-dashboards-on-optisigns",
       "title": "How to Display Grafana Dashboards on OptiSigns",
-      "updated_at": "2026-11-25T17:12:48Z",
+      "updated_at": "2026-12-28T18:19:10Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns"
     },
     "55450681344915": {
@@ -322,12 +322,12 @@
           "max_tokens_per_chunk": 300
         }
       },
-      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/56493703696659howtodisplayd-evpcfmhy4wsw",
-      "hash": "727d0efe4b288c3ba4edfb807686b6c775d35a80788248c48242c361204db506",
-      "path": "data\\docs\\56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/56493703696659howtodisplayd-dg0qmewjlgl6",
+      "hash": "5a8697fa2fd0eee2bb0b528545c2fb6cb66977be04b67bb2ae3e2307d6352734",
+      "path": "data/docs/56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
       "slug": "56493703696659-how-to-display-datadog-dashboards-on-optisigns",
       "title": "How to Display Datadog Dashboards on OptiSigns",
-      "updated_at": "2026-12-01T04:08:56Z",
+      "updated_at": "2026-12-28T18:18:48Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
     },
     "56498363329683": {
@@ -479,9 +479,54 @@
       "title": "Forgot Your Password or Didn't Get the Reset Email",
       "updated_at": "2026-12-28T17:10:52Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email"
+    },
+    "59043693139603": {
+      "chunking_config": {
+        "white_space_config": {
+          "max_overlap_tokens": 40,
+          "max_tokens_per_chunk": 300
+        }
+      },
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59043693139603optisignsplan-izadwk4874l1",
+      "hash": "a9ee3457ab2e2514364ea39c688d1eead5d52b60fa951cd9f43f2058a35fb153",
+      "path": "data/docs/59043693139603-optisigns-plans-and-pricing.md",
+      "slug": "59043693139603-optisigns-plans-and-pricing",
+      "title": "OptiSigns Plans and Pricing",
+      "updated_at": "2026-12-28T20:08:12Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing"
+    },
+    "59043702015891": {
+      "chunking_config": {
+        "white_space_config": {
+          "max_overlap_tokens": 40,
+          "max_tokens_per_chunk": 300
+        }
+      },
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59043702015891getanewpairin-7n8f4wxjzxq4",
+      "hash": "0a9e27b81e4e5f48fed49281a03f7d0b827f54e28d23ea4b6a20e8d72244ae9f",
+      "path": "data/docs/59043702015891-get-a-new-pairing-code-for-your-screen.md",
+      "slug": "59043702015891-get-a-new-pairing-code-for-your-screen",
+      "title": "Get a New Pairing Code for Your Screen",
+      "updated_at": "2026-12-28T20:24:28Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen"
+    },
+    "59043718910611": {
+      "chunking_config": {
+        "white_space_config": {
+          "max_overlap_tokens": 40,
+          "max_tokens_per_chunk": 300
+        }
+      },
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59043718910611muteascreenor-75ijri6la1mt",
+      "hash": "e150738d8a9156e481d22db766ab98071863264a4dc1a7414ef546f2139d4b26",
+      "path": "data/docs/59043718910611-mute-a-screen-or-change-its-volume.md",
+      "slug": "59043718910611-mute-a-screen-or-change-its-volume",
+      "title": "Mute a Screen or Change Its Volume",
+      "updated_at": "2026-12-28T20:16:12Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume"
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
-  "generated_at": "2026-12-28T17:28:07.994805+00:00",
+  "generated_at": "2026-12-29T15:36:03.799533+00:00",
   "version": 2
 }

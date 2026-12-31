@@ -524,9 +524,24 @@
       "title": "Mute a Screen or Change Its Volume",
       "updated_at": "2026-12-28T20:16:12Z",
       "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume"
+    },
+    "59128338772755": {
+      "chunking_config": {
+        "white_space_config": {
+          "max_overlap_tokens": 40,
+          "max_tokens_per_chunk": 300
+        }
+      },
+      "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59128338772755contentapprov-pru4cmmtnyx6",
+      "hash": "b44244794f25cb163cccf0c2f54f5bf08b28dc866d05f17255b89cbdf8e470ec",
+      "path": "data/docs/59128338772755-content-approval-with-revue.md",
+      "slug": "59128338772755-content-approval-with-revue",
+      "title": "Content Approval with Revue",
+      "updated_at": "2026-12-30T21:41:27Z",
+      "url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue"
     }
   },
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
-  "generated_at": "2026-12-30T14:51:35.201009+00:00",
+  "generated_at": "2026-12-31T15:02:02.730890+00:00",
   "version": 2
 }

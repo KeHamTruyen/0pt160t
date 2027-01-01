@@ -1,31 +1,17 @@
 {
-  "added": 1,
-  "articles": [
-    {
-      "chunks_estimated": 2,
-      "file_search": {
-        "display_name": "59128338772755-content-approval-with-revue.md",
-        "document": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/documents/59128338772755contentapprov-pru4cmmtnyx6",
-        "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
-        "operation_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk/upload/operations/59128338772755contentapprov-pru4cmmtnyx6"
-      },
-      "id": 59128338772755,
-      "status": "added",
-      "title": "Content Approval with Revue",
-      "url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue"
-    }
-  ],
+  "added": 0,
+  "articles": [],
   "chunking_config": {
     "white_space_config": {
       "max_overlap_tokens": 40,
       "max_tokens_per_chunk": 300
     }
   },
-  "chunks_estimated": 2,
+  "chunks_estimated": 0,
   "file_search_store_name": "fileSearchStores/optibotsupportdocs-o4n7dis0flfk",
-  "files_uploaded": 1,
-  "finished_at": "2026-12-31T15:02:03.306400+00:00",
-  "skipped": 30,
-  "started_at": "2026-12-31T15:01:53.610270+00:00",
+  "files_uploaded": 0,
+  "finished_at": "2027-01-01T15:32:37.136099+00:00",
+  "skipped": 31,
+  "started_at": "2027-01-01T15:32:35.372382+00:00",
   "updated": 0
 }
